@@ -1,1 +1,2 @@
-Sample text
+Welcome to the wiki!
+We're still setting up shop here...
