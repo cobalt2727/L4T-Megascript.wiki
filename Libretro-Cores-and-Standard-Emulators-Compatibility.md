@@ -53,7 +53,7 @@
 | Emulator name | Current status | Who said | When    |
 | ------------- | ------------- | --------- | ------- |
  | dolphin | builds | gman | 17 Sep 20 
-  | lr-dolphin | builds out dated | gman | 17 Sep 20 
+  | lr-dolphin | builds (Out Dated) | gman | 17 Sep 20 
 ### Genesis/Megadrive 
 | Emulator name | Current status | Who said | When    |
 | ------------- | ------------- | --------- | ------- |
@@ -109,7 +109,7 @@
 ### PSP 
 | Emulator name | Current status | Who said | When    |
 | ------------- | ------------- | --------- | ------- |
-| lr-ppsspp | builds | gman | 17 Sep 20 
+| lr-ppsspp | builds (Out Dated) | gman | 17 Sep 20 
 ### RPGMaker 2000/2004 
 | Emulator name | Current status | Who said | When    |
 | ------------- | ------------- | --------- | ------- |
