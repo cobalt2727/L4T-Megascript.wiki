@@ -2,8 +2,8 @@
 Some platforms have more that one emulator (Ex: Game Boy). They have they own tables below this list. This list can be changed in the future (Side note: lr means libretro/libretro core)
 | Platform it emulates | Emulator name | Current status | Who said | When    |
 | -------------------- | ------------- | -------------- | -------- | ------- | 
-| Arcade               | MAME          | builds         | gman     | 17/10/20|
-| Atari 2600 | lr-stella2014 | builds | gman | 17/10/20 
+| Arcade               | MAME          | builds         | gman     | 17 Sep 20|
+| Atari 2600 | lr-stella2014 | builds | gman | 17 Sep 20 
 | Atari 7800 | lr-prosystem | builds | gman | 17 Sep 20 
 | Atari 800 & 5200 | lr-atari800 | builds | gman | 17 Sep 20 
 | Atari Lynx | lr-handy | builds | gman | 17 Sep 20 
@@ -23,3 +23,6 @@ Some platforms have more that one emulator (Ex: Game Boy). They have they own ta
 | Sega CD | lr-genesis-plus-gx | builds | gman | 17 Sep 20 
 | Sega CD | Mega CD | lr-genesis-plus-gx | builds | gman | 17 Sep 20 
 
+## Famicom Disk System:
+| Emulator name | Current status | Who said | When    |
+| -------------------- | ------------- | --------------|
