@@ -1,8 +1,9 @@
-# This list contains the status of the Retroarch cores and Standard Emulators in alphabetic order. This is the way the list is organized:
-## Platform it emulates | Emulator name | Current status | Who said | When 
-# Some platforms have more that one emulator (Ex: Game Boy) This list can be changed in the future (Side note: lr means libretro/libretro core)
+# This list contains the status of the Retroarch cores and Standard Emulators in alphabetic order. 
+| Platform it emulates | Emulator name | Current status | Who said | When   |
+| -------------------- | ------------- | -------------- | -------- | ------ |
+Some platforms have more that one emulator (Ex: Game Boy) This list can be changed in the future (Side note: lr means libretro/libretro core)
 ## Arcade | MAME | builds | gman | 17 Sep 20 
-## Atari 2600 | lr-stella2014 | builds | gman | 17 Sep 20 
+## Atari 2600 | lr-stella2014 | builds | gman | 17/10/20 
 ## Atari 7800 | lr-prosystem | builds | gman | 17 Sep 20 
 ## Atari 800 & 5200 | lr-atari800 | builds | gman | 17 Sep 20 
 ## Atari Lynx | lr-handy | builds | gman | 17 Sep 20 
