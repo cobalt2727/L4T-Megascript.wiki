@@ -1,5 +1,5 @@
 # This list contains the status of the Retroarch cores and Standard Emulators in alphabetic order. 
-## Some platforms have more that one emulator (Ex: Game Boy). This list can be changed in the future &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      (Side note: lr means libretro/libretro core)
+## Some platforms have more that one emulator (Ex: Game Boy). This list can be changed in the future      (Side note: lr means libretro/libretro core)
 ### Arcade
 | Emulator name | Current status | Who said | When    |
 |------------- | -------------- | -------- | ------- | 
