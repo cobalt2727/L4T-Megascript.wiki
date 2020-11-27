@@ -1,2 +1,2 @@
 Welcome to the wiki!
-We're still setting up shop here...
+Cobalt is busy, Lang is not
