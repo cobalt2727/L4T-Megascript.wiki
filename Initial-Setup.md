@@ -1,11 +1,11 @@
 
 
-### First of all, here is a guide of how you can install the OS:
+### First things first, here's a guide to get you set up on installing Ubuntu to your Switch:
 
 https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537301/
 
-### After that, copy and paste the following command:
-sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt install bash curl -y && bash -c "$(curl -s https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core.sh)"
+### After you've got it set up, open a terminal (Ctrl + Alt + T or open it from the app list),then copy and paste the following command:
+`sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt install bash curl -y && bash -c "$(curl -s https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core.sh)"`
 
 And now you have access to the mega-script! <br>
 We recommend you to use first the initial setup with 0 or setup <br>
