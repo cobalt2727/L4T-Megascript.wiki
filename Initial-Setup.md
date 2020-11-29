@@ -9,7 +9,9 @@ https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537
 
 <br>
 We HIGHLY recommend that you first run the initial setup script by entering `0` or `setup` to ensure everything is in working order. <br>
-Here's all the options included in that: 
+Here's all the options included in that:
+<br>
+
 ## Swapfile
 Needs 2 GB of space. Very important to avoid potential crashes and lag
 
