@@ -8,7 +8,7 @@ https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537
 `sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt install bash curl -y && bash -c "$(curl -s https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core.sh)"`
 
 <br>
-We _**HIGHLY**_ recommend that you first run the initial setup script by entering `0` or `setup` to ensure everything is in working order. <br>
+We HIGHLY recommend that you first run the initial setup script by entering `0` or `setup` to ensure everything is in working order. <br>
 Here's all the options included in that: 
 ## Swapfile
 Needs 2 GB of space. Very important to avoid potential crashes and lag
