@@ -1,20 +1,21 @@
 
 
-### First things first, here's a guide to get you set up on installing Ubuntu to your Switch:
+# First things first, here's a guide to get you set up on installing Ubuntu to your Switch:
 
 https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537301/
 
-### After you've got it set up, open a terminal (Ctrl + Alt + T or open it from the app list),then copy and paste the following command:
+## After you've got it set up, open a terminal (Ctrl + Alt + T or open `Terminal` from the app list), then copy and paste the following command to automatically update, then run the megascript:
 `sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt install bash curl -y && bash -c "$(curl -s https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core.sh)"`
 
-And now you have access to the mega-script! <br>
-We recommend you to use first the initial setup with 0 or setup <br>
-Here is all the optional stuff: 
-### Swapfile
+<br>
+We _**HIGHLY**_ recommend that you first run the initial setup script by entering `0` or `setup` to ensure everything is in working order. <br>
+Here's all the options included in that: 
+## Swapfile
 Needs 2 GB of space. Very important to avoid potential crashes and lag
-### Joycon Mouse
-Let's you use the Joycons as a mouse. <Br>
-Button Assignation: 
+
+## Joycon Mouse
+Lets you use the joycons as - you guessed it - a mouse. <Br>
+Default button configs: 
 | Button | Key |
 |------------- | ----- |
 | B | Left Click |
@@ -27,12 +28,11 @@ Button Assignation:
 |Home | Escape |
 |+| Enter |
 |-| Back |
-### SDL2
-Builds and installs SDL2. Its require for many games in the script. It can take some time. <Br>
-The following games require SDL2:
+## SDL2
+Builds and installs SDL2. It's a _requirement_ for many games in the script, but can take some time to set up. <Br>
+### The following programs require SDL2:
+SRB2
 _List in progress_
 
-## And that is it! You are already to use any other script.  Check it individuals wiki pages to know more about some game or program 
-
-
-
+## And that's all! You're all set to install any other program included in the megascript.  Check the individual wiki pages to read more on a particular game or program.
+(You may want to hook up a USB keyboard and mouse to make setup easier...)
