@@ -26,7 +26,7 @@ Default button configs:
 | R | Volume Up  |
 |ZR| Brightness Up|
 |ZL| Brightness Down|
-|Photo| Disable-Enable mouse| 
+|Screenshot| Turn the mouse off and on (leave off when playing games)| 
 |Home | Escape |
 |+| Enter |
 |-| Back |
