@@ -22,10 +22,12 @@ Default button configs:
 |------------- | ----- |
 | B | Left Click |
 | A | Right Click|
+| X | Middle Mouse Button|
 | L | Volume Down|
 | R | Volume Up  |
 |ZR| Brightness Up|
 |ZL| Brightness Down|
+|D-PAD| Keyboard Arrow Keys|
 |Screenshot| Turn the mouse off and on (leave off when playing games)| 
 |Home | Escape |
 |+| Enter |
