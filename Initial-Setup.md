@@ -6,7 +6,7 @@ https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537
 
 ## After you've got it set up, open a terminal (Ctrl + Alt + T or open `Terminal` from the app list), then copy and paste the following command to automatically update, then run the megascript:
 >
-    sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt install bash curl -y && bash -c "$(curl -s https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core.sh)"`
+    sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt install bash curl -y && bash -c "$(curl -s https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core.sh)"
 
 <br>
 We HIGHLY recommend that you first run the initial setup script by entering `0` or `setup` to ensure everything is in working order. <br>
