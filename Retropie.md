@@ -1,4 +1,4 @@
-RetroPie allows you to turn your Nintendo Switch (and other supported devices) into a retro-gaming machine. It builds upon Raspbian, EmulationStation, RetroArch and many other projects to enable you to play your favorite Arcade, home-console, and classic PC games with the minimum set-up. For power users it also provides a large variety of configuration tools to customize the system as you want.
+[Retropie](https://github.com/RetroPie) allows you to turn your Nintendo Switch (and other supported devices) into a retro-gaming machine. It builds upon Raspbian, EmulationStation, RetroArch and many other projects to enable you to play your favorite Arcade, home-console, and classic PC games with the minimum set-up. For power users it also provides a large variety of configuration tools to customize the system as you want.
 (https://retropie.org.uk/)
 (https://github.com/RetroPie/RetroPie-Setup)
 
