@@ -36,7 +36,7 @@ Default button configs:
 ## SDL2
 Builds and installs SDL2. It's a _requirement_ for many games in the script, but can take some time to set up. <Br>
 ### The following programs require SDL2:
-SRB2, SRB2Kart, CSE2-Tweaks, SuperTux2
+SRB2, SRB2Kart, CSE2-Tweaks, SuperTux2, TheXTech <br>
 _List in progress_
 
 ## And that's all! You're all set to install any other program included in the megascript.  Check the individual wiki pages to read more on a particular game or program.
