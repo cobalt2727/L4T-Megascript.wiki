@@ -1,0 +1,15 @@
+A port of the original Super Mario 64 for the Nintendo 64 that allows you play the game on your Nintendo Switch. <br>
+Based on a decompilation project of the original game, now its possible to play the classic game natively and with a lot of upgrades, like 60 FPS, button remapping, texture fixes, analog camera, and much more to enhance the game experience <br>
+<br>
+Installation is simple with the megascript, but you will your own, legally dumped rom of the game to do so. Instructions on what to do are giving in the middle of the process <br>
+<br>
+Default button configs: 
+| Button | Key |
+|------------- | ----- |
+|Left Stick| Move |
+|Right Stick| Move Camera|
+| B | Jump |
+| Y | Punch |
+| L and ZL | Crouch|
+| R and ZR| Zoom Out Camera  |
+|+| Pause |
