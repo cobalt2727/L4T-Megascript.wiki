@@ -13,3 +13,12 @@ Default button configs:
 | L and ZL | Crouch|
 | R and ZR| Zoom Out Camera  |
 |+| Pause |
+
+Menu button configs: 
+| Button | Key |
+|------------- | ----- |
+|Left Stick| Move through the menu |
+| R | Go to options and cancel |
+| B | Accept |
+
+
