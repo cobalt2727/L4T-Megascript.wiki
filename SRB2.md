@@ -1,0 +1,13 @@
+SRB2 (Sonic Robo Blast 2) is an 3D open-source Sonic the Hedgehog fangame built using a modified version of Doom <br>
+<br>
+Installation will require having [SDL2](https://github.com/cobalt2727/L4T-Megascript/wiki/SM64Port) installed <br>
+<br>
+Default button configs: 
+| Button | Key |
+|------------- | ----- |
+|Left Stick| Move |
+|Right Stick| Move Camera|
+| B | Jump |
+| Y | Spin |
+|+| Pause |
+| Home | Menu
