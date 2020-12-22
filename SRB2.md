@@ -10,4 +10,12 @@ Default button configs:
 | B | Jump |
 | Y | Spin |
 |+| Pause |
-| Home | Menu
+| Home | Menu  |
+
+Menu button configs: 
+| Button | Key |
+|------------- | ----- |
+|Left Stick| Move through the menu |
+| B | Accept |
+| A and Home | Cancel |
+
