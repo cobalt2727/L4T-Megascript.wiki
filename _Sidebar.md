@@ -3,4 +3,4 @@
 
 ## Emulation
 ### [Retropie](https://github.com/cobalt2727/L4T-Megascript/wiki/Retropie)
-### [Libretro Cores and Standard Emulators Compatibilty ](https://github.com/cobalt2727/L4T-Megascript/wiki/Libretro-Cores-and-Standard-Emulators-Compatibility)
+### [Libretro Cores and Standard Emulators Compatibilty ](https://github.com/cobalt2727/L4T-Megascript/wiki/Libretro-core-and-standalone-emulator-compatibility)
