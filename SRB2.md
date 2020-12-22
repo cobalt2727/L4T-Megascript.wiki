@@ -17,5 +17,5 @@ Menu button configs:
 |------------- | ----- |
 |Left Stick| Move through the menu |
 | B | Accept |
-| A and Home | Cancel |
+| A | Cancel |
 
