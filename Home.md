@@ -1,1 +1,1 @@
-Cobalt has me trap in his basement 
+Cobalt has me trapped in his basement 
