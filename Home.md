@@ -1,1 +1,1 @@
-Cobalt has me trapped in his basement 
+Welcome to the L4T Megascript wiki! Use the sidebar on your right to navigate through here.
