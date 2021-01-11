@@ -7,7 +7,7 @@ It allows you to enjoy games for these two consoles in the Nintendo Switch with 
  **Networked Multiplayer <br>**
 <br>
 We have plans to add some default controller configs, but for now, you should map your controller manually (Be sure to select the right device before mapping) <br>
-The optimal config file should automatically install with the script, but in case you need to manual config it or you are curious about it, here you can see: <br>
+The optimal config file should automatically install with the script, but in case you need to manual config it or you are curious about it, here you can see it: <br>
 (Waiting for Cobalt to do it) <br>
 <br>
 Always remember to legally dump your game rom using apps like [CleanRip](https://wiibrew.org/wiki/CleanRip). <br>
