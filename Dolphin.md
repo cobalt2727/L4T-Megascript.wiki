@@ -15,4 +15,4 @@ The optimal config file should automatically install with the script, but in cas
 (listen Lang I'm lazy ok) <br>
 <br>
 Always remember to legally dump your game rom using apps like [CleanRip](https://wiibrew.org/wiki/CleanRip). <br>
-**WE DON'T APPROVE PIRACY**
+WE DON'T APPROVE PIRACY
