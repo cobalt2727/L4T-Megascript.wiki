@@ -6,7 +6,7 @@ It allows you to enjoy games from these two consoles on modern hardware with sev
  * **Widescreen (and in some cases where the Switch can handle it, higher resolutions)<br>**
  * **Online Multiplayer <br>**
 <br>
-For this script, we automatically build the most recent release following https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux and then attempt to automatically import settings that we believe are optimal for as many games as possible. Bear in mind the Switch isn't powerful enough to run the entire library of the GameCube or the Wii, but it can handle a decent amount of them at fullspeed! <br>
+For this script, we automatically build the most recent release following [https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux) and then attempt to automatically import settings that we believe are optimal for as many games as possible. Bear in mind the Switch isn't powerful enough to run the entire library of the GameCube or the Wii, but it can handle a decent amount of them at fullspeed! <br>
 <br>
 We also have the script import controller configs, but if you don't like our setup you should map your controller manually **(make sure you don't overwrite our controller profiles and save your own, since these will get overwritten if you re-run the Dolphin script to update!)** <br>
 <br>
