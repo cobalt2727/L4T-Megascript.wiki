@@ -8,7 +8,7 @@ It allows you to enjoy games from these two consoles on modern hardware with sev
 <br>
 For this script, we automatically build the most recent release following Dolphin's manual build guide found [[here|https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux]]. We then attempt to automatically import settings that we believe are optimal for as many games as possible. Bear in mind the Switch isn't powerful enough to run the entire library of the GameCube or the Wii, but it can handle a decent amount of them at fullspeed! <br>
 <br>
-We also have the script import controller configs, but if you don't like our setup you should map your controller manually **(make sure you don't overwrite our controller profiles and save your own, since these will get overwritten if you re-run the Dolphin script to update!)** <br>
+We also have the script import controller configs, but if you don't like our setup you should map your controller manually (make sure you don't overwrite our controller profiles and save your own, since these will get overwritten if you re-run the Dolphin script to update!) <br>
 <br>
 The optimal config file should automatically install with the script, but in case you need to manually configure it or you're just curious, you can see it below: <br>
 (Waiting for Cobalt to do it) <br>
