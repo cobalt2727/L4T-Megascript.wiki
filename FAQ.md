@@ -1,12 +1,5 @@
  # Frequently Asked Questions
 
-**Why does this project started?** <br>
-In the words of our leader and savior Cobalt: <br>
-"I was turning my younger brothers' switch into an emulation machine for 'em
-they never really used it all that much but around the same time i started getting familiar with bash scripting as a concept
-and i went "hey wait a second - i can take two weeks' worth of research and tweaking and automate it for people"
-since i was seeing a lot of people stuck on the same stuff i was on Discord and miscellaneous forums" <br>
-<br>
 **Are the scripts compatible with other devices than the Nintendo Switch** <br>
 Testing in other devices hasn't been made and we can't assure it will work. The scripts are optimized to work with an ARM64 architecture <br>
 <br>
