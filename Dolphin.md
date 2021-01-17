@@ -13,6 +13,7 @@ We also have the script import controller configs, but if you don't like our set
 The optimal config file should automatically install with the script, but in case you need to manually configure it or you're just curious, you can see it below: <br>
 (Waiting for Cobalt to do it) <br>
 (listen Lang I'm lazy ok) <br>
+(Still waiting for Cobalt) <br>
 <br>
 Always remember to legally dump your game rom using apps like [CleanRip](https://wiibrew.org/wiki/CleanRip). <br>
 WE DON'T APPROVE PIRACY
