@@ -8,6 +8,9 @@ https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537
 >
     sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt install bash gnutls-bin curl zenity -y && hash -r && bash <( curl https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor.sh ) "gui"
 
+### IMPORTANT NOTE IF YOU GET ERRORS INVOLVING TURUL REPOSITORIES - run the following code to fix your update servers, then run the script again:
+>
+    sudo sed -E -i 's/turul.canonical/ports.ubuntu/g' /etc/apt/sources.list; sudo apt update
 
 <br>
 We HIGHLY recommend that you first run the initial setup script by entering `0` or `setup` to ensure everything is in working order. <br>
