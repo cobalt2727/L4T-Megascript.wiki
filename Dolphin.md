@@ -1,5 +1,6 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Dolphin-logo.svg/1024px-Dolphin-logo.svg.png" width="512" height="512"> <br>
-Dolphin is an emulator and debugger for the Nintendo GameCube and the Nintendo Wii.<br>
+Dolphin is an emulator and debugger for the Nintendo GameCube and the Nintendo Wii.
+<br>
 It allows you to enjoy games from these two consoles on modern hardware with several enhancements, including: <br>
 <br>
  * **Compatibility with most PC controllers (including the Nintendo Pro Controller and the Joycons) <br>**
@@ -15,4 +16,4 @@ The optimal config file should automatically install with the script, but in cas
 (listen Lang I'm lazy ok) <br>
 (Still waiting for Cobalt) <br>
 <br>
-Always remember to legally dump your game rom using apps like [CleanRip](https://wiibrew.org/wiki/CleanRip). **PIRACY IS NOT SUPPORTED HERE.** <br>
+Always remember to legally dump your game rom using apps like [CleanRip](https://wiibrew.org/wiki/CleanRip). PIRACY IS NOT SUPPORTED HERE. <br>
