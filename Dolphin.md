@@ -11,11 +11,6 @@ For this script, we automatically build the most recent release following Dolphi
 <br>
 We also have the script import controller configs, but if you don't like our setup you should map your controller manually (make sure you don't overwrite our controller profiles and save your own, since these will get overwritten if you re-run the Dolphin script to update!) <br>
 <br>
-The optimal config file should automatically install with the script, but in case you need to manually configure it or you're just curious, you can see it below: <br>
-(Waiting for Cobalt to do it) <br>
-(listen Lang I'm lazy ok) <br>
-(Still waiting for Cobalt) <br>
-(Lmao I forgot this even existed) <br> 
-(I will continue this gag until Cobalt does something to stop me) <br>
+The optimal config file should automatically install with the script, but in case you need to manually configure it or you're just curious, you can check our configs for a reference by opening the /assets/Dolphin/ or /assets/Dolphin-Config/ folders in this repository.
 <br>
-Always remember to legally dump your game rom using apps like [CleanRip](https://wiibrew.org/wiki/CleanRip). PIRACY IS NOT SUPPORTED HERE. <br>
+Always remember to legally dump your game rom using apps like [CleanRip](https://wii.guide/dump-games). PIRACY IS NOT SUPPORTED HERE. <br>
