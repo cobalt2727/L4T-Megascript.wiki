@@ -114,7 +114,7 @@
 ### PlayStation 2
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------- |
-| PCSX2 (standalone) | Broken | Lang Kasempo | 17 Sep 20 
+| PCSX2 (standalone) | Doesn't exist on ARM | Lang Kasempo | 17 Sep 20 
 | Play! PS2 Emulator | Builds (emulation broken) | Lang Kasempo | 29 Oct 20 |
 ### PlayStation Portable 
 | Emulator name | Current status | Tester | Date    |
