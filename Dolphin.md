@@ -13,4 +13,4 @@ We also have the script import controller configs, but if you don't like our set
 <br>
 The optimal config file should automatically install with the script, but in case you need to manually configure it or you're just curious, you can check our configs for a reference by opening the /assets/Dolphin/ or /assets/Dolphin-Config/ folders in this repository.
 <br>
-Always remember to legally dump your game rom using apps like [CleanRip](https://wii.guide/dump-games). PIRACY IS NOT SUPPORTED HERE. <br>
+Always remember to legally dump your game rom using apps like [[CleanRip|https://wii.guide/dump-games]]. PIRACY IS NOT SUPPORTED HERE. <br>
