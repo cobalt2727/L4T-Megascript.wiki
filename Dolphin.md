@@ -13,4 +13,7 @@ We also have the script import controller configs, but if you don't like our set
 <br>
 The optimal config file should automatically install with the script, but in case you need to manually configure it or you're just curious, you can check our configs for a reference by opening the /assets/Dolphin/ or /assets/Dolphin-Config/ folders in this repository.
 <br>
+When setting up your own controls with your Wii games, checking out [[this list|https://en.wikipedia.org/wiki/List_of_Wii_games_with_traditional_control_schemes]] may help - it's much easier to map controls to a Classic Controller or Gamecube controller whenever a Wii game supports them.
+<br>
+<br>
 Always remember to legally dump your game rom using apps like [[CleanRip|https://wii.guide/dump-games]]. PIRACY IS NOT SUPPORTED HERE. <br>
