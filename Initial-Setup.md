@@ -35,6 +35,9 @@ Default button configs:
 |Home | Escape |
 |+| Enter |
 |-| Back |
+| Right Stick Click | F5 |
+| Left Stick XY | Mouse XY |
+| Right Stick XY | Scroll XY |
 ## SDL2
 Builds and installs SDL2. It's a _requirement_ for many games in the script, but can take some time to set up. <Br>
 ### The following programs require SDL2:
