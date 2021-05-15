@@ -8,10 +8,11 @@ https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537
 >
     sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt install bash gnutls-bin curl zenity -y && hash -r && bash <( curl https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor.sh ) "gui"
 
-### IMPORTANT NOTE IF YOU GET ERRORS INVOLVING TURUL REPOSITORIES - run the following code to fix your update servers, then run the script again:
->
-    sudo sed -E -i 's/turul.canonical/ports.ubuntu/g' /etc/apt/sources.list; sudo apt update
-
+### IMPORTANT NOTE IF YOU GET ERRORS INVOLVING TURUL REPOSITORIES <br>
+You haven't installed L4T Ubuntu correctly, apply whatever the latest update is **_on top of_** 3.2.0. A guide can be found here:
+<br>
+[L4T Ubuntu GBATemp project page](https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537301/)
+<br>
 <br>
 We HIGHLY recommend that you first run the initial setup script by entering `0` or `setup` to ensure everything is in working order. <br>
 Here's all the options included in that:
@@ -45,4 +46,4 @@ SRB2, SRB2Kart, CSE2-Tweaks, SuperTux2, TheXTech <br>
 _List in progress_
 
 ## And that's all! You're all set to install any other program included in the megascript.  Check the individual wiki pages to read more on a particular game or program.
-(You may want to hook up a USB keyboard and mouse to make setup easier...)
+(If possible, you **definitely** want to hook up a USB keyboard and mouse to make setup easier...)
