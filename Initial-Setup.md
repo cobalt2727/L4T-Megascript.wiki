@@ -6,7 +6,7 @@ https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537
 
 ## After you've got it set up, open a terminal (Ctrl + Alt + T or open `Terminal` from the app list), then copy and paste the following command to automatically update, then run the megascript: (hint: if running over ssh with no display, remove "gui")
 >
-    sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt install bash dialog gnutls-bin curl zenity -y && hash -r && bash <( curl https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor.sh ) "gui"
+    sudo apt update && sudo apt upgrade -y && sudo apt install bash dialog gnutls-bin curl zenity -y && hash -r && bash <( curl https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor.sh ) "gui"
 
 ## An application "L4T Megascript" will be added to your system after you run the megascript for the first time.
 
