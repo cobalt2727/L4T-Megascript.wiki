@@ -19,7 +19,7 @@ You haven't finished fully installing L4T Ubuntu, apply whatever the latest upda
 We HIGHLY recommend that you first run the initial setup script to ensure everything is in working order. <br>
 Here's all the options included in that:
 <br>
-## Flatpack Fix
+## Flatpak Fix
 Workaround permissions issues due to options not supported in L4T Kernel
 
 ## JoyCon Mouse
