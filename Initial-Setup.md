@@ -11,7 +11,7 @@ https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537
 ## An application "L4T Megascript" will be added to your system after you run the megascript for the first time.
 
 ### IMPORTANT NOTE IF YOU GET ERRORS INVOLVING TURUL REPOSITORIES <br>
-You haven't installed L4T Ubuntu correctly, apply whatever the latest update is **_on top of_** 3.2.0. A guide can be found here:
+You haven't finished fully installing L4T Ubuntu, apply whatever the latest update is **_on top of_** 3.2.0. A guide can be found here:
 <br>
 [L4T Ubuntu GBATemp project page](https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537301/)
 <br>
