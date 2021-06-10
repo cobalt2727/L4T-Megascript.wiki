@@ -17,7 +17,8 @@ Boot your switch and you will have the L4T-Megascript in your applications list 
 ### Option B (run the megascript directly from the terminal):
 Boot L4T on your Switch and open a terminal (Ctrl + Alt + T or open `Terminal` from the app list), then copy and paste the following command to automatically update dependencies and run the megascript: (hint: if running over ssh with no display, remove "gui")
 >
-    sudo apt update && sudo apt upgrade -y && sudo apt install bash dialog gnutls-bin curl zenity -y && hash -r && bash <( curl https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor2.sh ) "gui"
+    bash <( wget -O - https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor2.sh ) "gui"
+
 
 ## An application "L4T Megascript" will be added to your system after you run the megascript for the first time.
 
