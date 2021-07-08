@@ -1,4 +1,4 @@
-<img src="https://github.com/ptitSeb/box64/raw/main/Box64Logo.png" height=300> <br>
+<img src="https://github.com/ptitSeb/box64/raw/main/Box64Logo.png" height=250> <br>
 
 [Box64](https://github.com/ptitSeb/box64) allows you to run x86_64 compiled linux binaries/programs/applications/games on arm64 hardware (like the Switch). Box64 uses the native versions of some "system" libraries, like libc, libm, SDL, and OpenGL, it's easy to integrate and use with most applications, and performance can be surprisingly high in many cases. <Br>
 
