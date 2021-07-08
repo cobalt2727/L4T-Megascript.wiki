@@ -5,6 +5,7 @@
 ### [Retropie](https://github.com/cobalt2727/L4T-Megascript/wiki/Retropie)
 ### [Libretro Cores and Standard Emulator Compatibilty List ](https://github.com/cobalt2727/L4T-Megascript/wiki/Libretro-core-and-standalone-emulator-compatibility-list)
 ### [Dolphin](https://github.com/cobalt2727/L4T-Megascript/wiki/Dolphin)
+### [Box64](https://github.com/cobalt2727/L4T-Megascript/wiki/Box64-(Experimental))
 ## Standalone Games 
 ### [SM64Port](https://github.com/cobalt2727/L4T-Megascript/wiki/SM64Port)
 ### [SRB2](https://github.com/cobalt2727/L4T-Megascript/wiki/SRB2)
