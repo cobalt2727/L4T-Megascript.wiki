@@ -57,10 +57,10 @@ Default button configs for JoyCons/Pro Controller (other controllers similar):
 | Left Stick XY | Mouse XY |
 | Right Stick XY | Scroll XY |
 ## SDL2
-Builds and installs newer patched SDL2. It's a _requirement_ for many games in the script, but can take some time to set up. <Br>
+Installs SDL2.0.14 debian binaries compiled on Switch hardware ([RetroPie SDL2.0.14 Fork](https://github.com/RetroPie/SDL/tree/retropie-2.0.14)). It's a _requirement_ for many games in the script (which is why we install as part of the main L4t-Megascript as well as include in the Initial Setup script.<Br>
 ### The following programs require SDL2:
-SRB2, SRB2Kart, CSE2-Tweaks, SuperTux2, Celeste (Pico-8 Port), Flappy Bird, SM64 Port, RetroPie (automatically installs with Retropie) <br>
+SRB2, SRB2Kart, CSE2-Tweaks, SuperTux2, Celeste (Pico-8 Port), Flappy Bird, SM64 Port, RetroPie (automatically installs with Retropie), Box64 <br>
 _List in progress_
 
-## And that's all! You're all set to install any other program included in the megascript.  Check the individual wiki pages to read more on a particular game or program.
+## And that's all! You're all set to install any other program included in the Megascript.  Check the individual wiki pages to read more on a particular game or program.
 (If possible, you **definitely** want to hook up a USB keyboard and mouse to make setup easier...)
