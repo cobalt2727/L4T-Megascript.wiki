@@ -20,7 +20,7 @@ Boot L4T on your Switch and open a terminal (Ctrl + Alt + T or open `Terminal` f
     bash <( wget -O - https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor2.sh ) "gui"
 
 
-## An application "L4T Megascript" will be added to your system after you run the megascript for the first time.
+## An application "L4T Megascript" will be added to your system when you run the megascript for the first time.
 
 ### IMPORTANT NOTE IF YOU GET ERRORS INVOLVING TURUL REPOSITORIES <br>
 You haven't finished fully installing L4T Ubuntu, apply whatever the latest update is **_on top of_** 3.2.0. A guide can be found here:
