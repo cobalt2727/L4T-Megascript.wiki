@@ -28,7 +28,7 @@
 
 **[Celeste (Pico-8 Port)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/celeste_install.sh)**: A tight platforming game which lead to the development of Celeste 
 
-**[Flappy Bird](https://github.com/theofficialgman/flappy/blob/master/flappy_install.sh)**: A game about a bird flying in between warp pipes 
+**[Flappy Bird](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/flappy_install.sh)**: A game about a bird flying in between warp pipes 
 
 **[supertux](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/ST2.sh)**: A 2D jump and run sidescroller game in a style similar to the original Super Mario games 
 
