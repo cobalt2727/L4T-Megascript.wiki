@@ -1,8 +1,7 @@
 
 
 # First things first, here's a guide to get you set up on installing Ubuntu to your Switch:
-
-https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537301/
+https://wiki.switchroot.org/en/Linux/Ubuntu-Install-Guide
 
 ## Install/Run the Megascript
 ### Option A (no terminal use needed):
