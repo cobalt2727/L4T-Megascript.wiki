@@ -24,7 +24,7 @@ Boot L4T on your Switch and open a terminal (Ctrl + Alt + T or open `Terminal` f
 ### IMPORTANT NOTE IF YOU GET ERRORS INVOLVING TURUL REPOSITORIES <br>
 You haven't finished fully installing L4T Ubuntu, apply whatever the latest update is **_on top of_** 3.2.0. A guide can be found here:
 <br>
-[L4T Ubuntu GBATemp project page](https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537301/)
+[L4T Ubuntu Install Guide](https://wiki.switchroot.org/en/Linux/Ubuntu-Install-Guide)
 <br>
 <br>
 We HIGHLY recommend that you first run the initial setup script to ensure everything is in working order. <br>
