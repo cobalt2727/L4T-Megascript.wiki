@@ -1,0 +1,67 @@
+### Welcome to the L4T Megascript wiki! Use the sidebar on your right to navigate through here.
+### (or start with the [initial setup](https://github.com/cobalt2727/L4T-Megascript/wiki/Initial-Setup) )
+
+## Scripts
+**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs the joycon mouse, flatpack repo, SDL2 etc 
+
+**[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: download and install updates from the repos (check this at least once daily!) 
+
+**[Auto Config Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/)**: Update L4T Megascript autoconfigs for games (very helpful, [FILESIZE] download size though) 
+
+**[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: stream games from your PC as long as it has an Nvidia GPU! 
+
+**[Discord (Webcord)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh)**: Discord Web App 
+
+**[ocs-url](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/ocs-url.sh)**: Support for the Pling store's Install button 
+
+**[Box64](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh)**: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems 
+
+## Games And Emulators
+**[Dolphin](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/dolphin/main.sh)**: Gamecube and Wii emulator, latest development version 
+
+**[MultiMC (Minecraft Java)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh)**: Mincraft Launcher, Instance, and Mod Manager 
+
+**[Minecraft Bedrock](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft-bedrock-appimage.sh)**: Android Minecraft Bedrock Version. Ownership of the Android Version Required 
+
+**[SM64Port](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SM64.sh)**: A native port of the classic game for the N64 (requires a ROM) 
+
+**[SRB2](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2.sh)**: A 3D open-source Sonic the Hedgehog fangame built using a modified version of Doom 
+
+**[RetroPie](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/retropie_auto.sh)**: Powerful frontend for both emulators and native programs alike 
+
+**[Celeste (Pico-8 Port)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/celeste_install.sh)**: A tight platforming game which lead to the development of Celeste 
+
+**[Flappy Bird](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/flappy_install.sh)**: A game about a bird flying in between warp pipes 
+
+**[supertux](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/ST2.sh)**: A 2D jump and run sidescroller game in a style similar to the original Super Mario games 
+
+**[SRB2Kart](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2Kart.sh)**: A kart racing game based on the 3D Sonic the Hedgehog fangame SRB2 
+
+## IDE
+**[Thonny Python IDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/thonny.sh)**: Thonny is an integrated development environment for Python that is designed for beginners 
+
+**[VSCode](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/vscode.sh)**: Source code editor with many features 
+
+## Extras
+**[Barrier](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/barrier.sh)**: Share your mouse and keyboard between multiple computers 
+
+**[ALL THE SHOVELWARE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/almost_nineteen_entire_gigabytes_of_shovelware.sh)**: Literally just installs all packages starting with games (WARNING: THIS IS LIKE 19 GB) 
+
+**[PrusaSlicer](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/prusaslicer.sh)**: PrusaSlicer is an open-source, feature-rich, frequently updated tool for 3D Printing 
+
+## Desktop Environments
+**[Budgie Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/budgie.sh)**: Budgie's design emphasizes simplicity, minimalism and elegance 
+
+**[Cinnamon Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/cinnamon.sh)**: (Warning this script is experimental) Cinnamon is a free and open-source desktop environment for the X Window System that derives from GNOME 3 but follows traditional desktop metaphor conventions. 
+
+**[Gnome Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/gnome.sh)**: GNOME is a free and open-source desktop environment for Unix-like operating systems. 
+
+**[LXDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/lxde.sh)**: (Warning this script is experimental) LXDE is a free desktop environment with comparatively low resource requirements 
+
+**[Mate Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/mate.sh)**: (Warning this script is experimental) An Argentine user of Arch Linux started the MATE project to fork and continue GNOME 2 in response to the negative reception of GNOME 3, which had replaced its traditional taskbar with GNOME Shell. 
+
+**[Openbox](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/openbox.sh)**: (Warning this script is experimental) Openbox is a free, stacking window manager for the X Window System 
+
+**[Ukui Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/ukui.sh)**: UKUI provides a simpler and more enjoyable experience for browsing, searching and managing your computer. 
+
+**[Unity Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/unity.sh)**: Unity is a graphical shell for the GNOME desktop environment originally developed by Canonical Ltd. for its Ubuntu operating system 
