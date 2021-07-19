@@ -6,8 +6,6 @@
 
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: download and install updates from the repos (check this at least once daily!) 
 
-**[Auto Config Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/)**: Update L4T Megascript autoconfigs for games (very helpful, [FILESIZE] download size though) 
-
 **[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: stream games from your PC as long as it has an Nvidia GPU! 
 
 **[Discord (Webcord)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh)**: Discord Web App 
@@ -43,9 +41,11 @@
 **[VSCode](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/vscode.sh)**: Source code editor with many features 
 
 ## Extras
+**[AntiMicroX](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/antimicrox.sh)**: A graphical program used to map gamepad keys to keyboard, mouse, scripts and macros. 
+
 **[Barrier](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/barrier.sh)**: Share your mouse and keyboard between multiple computers 
 
-**[ALL THE SHOVELWARE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/almost_nineteen_entire_gigabytes_of_shovelware.sh)**: Literally just installs all packages starting with games (WARNING: THIS IS LIKE 19 GB) 
+**[ALL THE SHOVELWARE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/almost_nineteen_entire_gigabytes_of_shovelware.sh)**: (WARNING: THIS IS LIKE 19 GB) Literally just installs all packages starting with games 
 
 **[PrusaSlicer](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/prusaslicer.sh)**: PrusaSlicer is an open-source, feature-rich, frequently updated tool for 3D Printing 
 
