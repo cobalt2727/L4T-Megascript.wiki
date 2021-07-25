@@ -23,7 +23,7 @@ This can be found at `/usr/share/applications/` if you want to remove our .deskt
 <br>
 
 ### IMPORTANT NOTE IF YOU GET ERRORS INVOLVING TURUL REPOSITORIES <br>
-You are running an old and unsupported version of L4T Ubuntu, and should definitely update for the best experience. [Follow the steps above, Option A](https://github.com/cobalt2727/L4T-Megascript/wiki/Initial-Setup/_edit#option-a-no-terminal-use-needed-update-to-l4t-340-for-use-on-nintendo-switch-only---not-applicable-to-other-tegra-hardware)
+You are running an old and unsupported version of L4T Ubuntu, and should definitely update for the best experience. [Follow the steps above, Option A](https://github.com/cobalt2727/L4T-Megascript/wiki/Initial-Setup#option-a-no-terminal-use-needed-update-to-l4t-340-for-use-on-nintendo-switch-only---not-applicable-to-other-tegra-hardware)
 <br>
 <br>
 We HIGHLY recommend that you first run the initial setup script to ensure everything is in working order. <br>
