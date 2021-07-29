@@ -31,7 +31,9 @@
 
 **[Flappy Bird](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/flappy_install.sh)**: A game about a bird flying in between warp pipes 
 
-**[supertux](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/ST2.sh)**: A 2D jump and run sidescroller game in a style similar to the original Super Mario games 
+**[SuperTux](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/ST2.sh)**: A 2D jump and run sidescroller game in a style similar to the original Super Mario games 
+
+**[SuperTuxKart](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/supertuxkart.sh)**: SuperTuxKart is a free kart racing game. It focuses on fun and not on realistic kart physics. Instructions can be found on the in-game help page. 
 
 **[SRB2Kart](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2Kart.sh)**: A kart racing game based on the 3D Sonic the Hedgehog fangame SRB2 
 
