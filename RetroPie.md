@@ -6,6 +6,8 @@ Original web page: https://retropie.org.uk/ <Br>
 
 Installation is simple with the Megascript but takes a while since a default list of emulators are all built directly from source code on your device.
 
+RetroPie provides their own documentation for setting up controllers, found [here](https://retropie.org.uk/docs/Controller-Configuration/)
+
 The Megascript implements an arbitrary game detection script for RetroPie. Any games you install on your system that show in the standard applications list under the games category will be detected and added to the ports menu in RetroPie. (This is accomplished by custom python and bash scripts which run on every shutdown/restart of emulationstation)
 
 Power users may have the desire to install more cores than installed by the Megascript by default. Its recommended that you use the Megascript install due to custom features and fixes that it includes. After it has installed you can navigate the RetroPie setup script as normal to install more cores as seen here:
