@@ -2,7 +2,7 @@
 ### (or start with the [initial setup](https://github.com/cobalt2727/L4T-Megascript/wiki/Initial-Setup) )
 
 ## Scripts
-**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs the joycon mouse, flatpack repo, SDL2 etc 
+**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs the joycon mouse, flatpak repo, SDL2 etc 
 
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: download and install updates from the repos (check this at least once daily!) 
 
