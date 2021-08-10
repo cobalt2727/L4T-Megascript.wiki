@@ -10,7 +10,7 @@
 
 **[Discord (Webcord)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh)**: Discord Web App 
 
-**[ocs-url](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/ocs-url.sh)**: Support for the Pling store's Install button 
+**[Install desktop themes](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/ocs-url.sh)**: Script to compile ocs-url to enable the Install button on the Pling website 
 
 **[Box64](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh)**: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems 
 
