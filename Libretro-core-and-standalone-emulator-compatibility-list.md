@@ -107,10 +107,11 @@
 | ------------- | ------------- | --------- | ------- |
 | lr-beetle-pce-fast | Builds | gman | 17 Sep 20 
 | lr-supergrafx | Builds | gman | 17 Sep 20 
-### PlaySptation 1 
+### PlayStation 1 
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------
 | lr-pcsx-rearmed | Builds | gman | 17 Sep 20 
+| Duckstation | untested
 ### PlayStation 2
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------- |
