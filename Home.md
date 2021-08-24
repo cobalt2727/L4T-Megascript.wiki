@@ -1,6 +1,6 @@
 ### Welcome to the L4T Megascript wiki! Use the sidebar on your right to navigate through here.
 ### (or start with the [initial setup](https://github.com/cobalt2727/L4T-Megascript/wiki/Initial-Setup) )
-
+### Below is a list of supported Megascript install scripts with a short description and link to the source.
 ## Scripts
 **[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs the joycon mouse, flatpak repo, SDL2 etc 
 
