@@ -4,7 +4,7 @@
 ## Scripts
 **[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs the joycon mouse, flatpak repo, SDL2 etc 
 
-**[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: download and install updates from the repos (check this at least once daily!) 
+**[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update RetroPie (now with binary installs), Apt Packages, Dolphin, and other Megascript Apps (check this frequently!) 
 
 **[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: stream games from your PC as long as it has an Nvidia GPU! 
 
