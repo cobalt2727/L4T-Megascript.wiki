@@ -8,7 +8,6 @@ You're in luck - we've got a Discord server: <Br>
 
 ### Below is a list of supported Megascript install scripts with a short description and link to the source.
 ## Scripts
-## Scripts
 **[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs the joycon mouse, flatpak repo, SDL2 etc 
 
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update RetroPie (now with binary installs), Apt Packages, Dolphin, and other Megascript Apps (check this frequently!) 
