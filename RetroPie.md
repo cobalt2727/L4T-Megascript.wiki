@@ -2,7 +2,7 @@
 
 [Retropie](https://github.com/RetroPie/RetroPie-Setup) allows you to turn your Nintendo Switch (and other supported devices) into a retro-gaming machine. It builds upon Raspbian, EmulationStation, RetroArch and many other projects to enable you to play your favorite Arcade, home-console, and classic PC games with the minimum set-up. For power users it also provides a large variety of configuration tools to customize the system as you want. <Br>
 Original web page: https://retropie.org.uk/ <Br>
-[List of tested cores/emulators](https://github.com/cobalt2727/L4T-Megascript/wiki/Libretro-core-and-standalone-emulator-compatibility-list)
+[List of tested cores/emulators](https://github.com/cobalt2727/L4T-Megascript/wiki/Libretro-core-and-standalone-emulator-compatibility-list) <Br>
 [Binaries Included in the Megascript Repo](https://github.com/cobalt2727/L4T-Megascript/tree/master/assets/RetroPie/Binaries/tegra-x1/libretrocores)
 
 Installation is simple with the Megascript and can be quite fast, usually less than an hour, thanks to the new Megascript supplied Core binaries for most of the cores.
