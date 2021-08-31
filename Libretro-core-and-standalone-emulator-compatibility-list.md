@@ -64,7 +64,7 @@
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------- |
 | lr-genesis-plus-gx | Builds | gman | 17 Sep 20 |
-| lr-picodrive | Unknown, probably builds | Cobalt | 28 Nov 20 |
+| lr-picodrive | Builds | gman | 30 Aug 21 |
 
 ### LOVE2D Framework 
 | Emulator name | Current status | Tester | Date    |
