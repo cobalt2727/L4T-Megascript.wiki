@@ -111,7 +111,8 @@
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------
 | lr-pcsx-rearmed | Builds | gman | 17 Sep 20 
-| Duckstation | untested
+| Duckstation | [Builds](https://github.com/stenzek/duckstation#linux-1), won't get a Megascript entry until it can do **sudo make install** | Cobalt | 30 Aug 21
+| lr-duckstation | Builds | Cobalt | 30 Aug 21
 ### PlayStation 2
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------- |
