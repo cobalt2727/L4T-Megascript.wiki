@@ -29,6 +29,10 @@ You're in luck - we've got a Discord server: <Br>
 
 **[SM64Port](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SM64.sh)**: A native port of the classic game for the N64 (requires a ROM) 
 
+**[Citra](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/citra.sh)**: 3DS emulator, now works on Bionic (18.04) and up! 
+
+**[MelonDS](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/melonDS.sh)**: DS emulator which aims at providing fast and accurate Nintendo DS emulation. Now works on Bionic (18.04) and up! 
+
 **[SRB2](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2.sh)**: A 3D open-source Sonic the Hedgehog fangame built using a modified version of Doom 
 
 **[RetroPie](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/retropie_auto.sh)**: Powerful frontend for both emulators and native programs alike 
