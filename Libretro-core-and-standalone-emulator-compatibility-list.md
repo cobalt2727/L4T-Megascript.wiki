@@ -101,7 +101,7 @@
 | lr-fbneo | Builds | gman | 17 Sep 20 
   | lr-fceumm | Builds | gman | 17 Sep 20 
  | lr-nestopia | Builds | gman | 17 Sep 20 
-  | lr-quickness | Builds | gman | 17 Sep 20 
+  | lr-quicknes | Builds | gman | 17 Sep 20 
 ### PC Engine 
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------- |
