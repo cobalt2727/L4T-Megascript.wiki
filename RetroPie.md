@@ -13,5 +13,5 @@ The Megascript implements an arbitrary game detection script for RetroPie. Any g
 
 Power users may have the desire to install more cores than installed by the Megascript by default. Its recommended that you use the Megascript install due to custom features and fixes that it includes. After it has installed you can navigate the RetroPie setup script as normal to install more cores as seen here:
 >
-    cd RetroPie-Setup
+    cd ~/RetroPie-Setup
     sudo ./retropie_setup.sh
