@@ -12,7 +12,7 @@ You're in luck - we've got a Discord server: <Br>
 
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update RetroPie (now with binary installs), Apt Packages, Dolphin, and other Megascript Apps (check this frequently!) 
 
-**[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: stream games from your PC as long as it has an Nvidia GPU! 
+**[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: stream games from your PC (NVIDIA GPUS use Geforce Experience on Windows (or Sunshine on Linux) AMD GPUS use Sunshine on Windows/Linux)! 
 
 **[Discord (Webcord)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh)**: Discord Web App 
 
