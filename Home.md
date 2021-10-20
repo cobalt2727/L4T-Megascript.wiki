@@ -25,7 +25,7 @@ You're in luck - we've got a Discord server: <Br>
 
 **[MultiMC (Minecraft Java)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh)**: Mincraft Launcher, Instance, and Mod Manager 
 
-**[Minecraft Bedrock](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft-bedrock-appimage.sh)**: Android Minecraft Bedrock Version. Ownership of the Android Version Required 
+**[Minecraft Bedrock](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft-bedrock-appimage.sh)**: Android Minecraft Bedrock Version. Ownership of the Android Version Required (1.16.X and up for ARM64 only systems) 
 
 **[SM64Port](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SM64.sh)**: A native port of the classic game for the N64 (requires a ROM) 
 
