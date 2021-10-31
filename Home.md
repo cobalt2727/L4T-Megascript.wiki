@@ -8,15 +8,15 @@ You're in luck - we've got a Discord server: <Br>
 
 ### Below is a list of supported Megascript install scripts with a short description and link to the source.
 ## Scripts
-**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs the joycon mouse, flatpak repo, SDL2 etc 
+**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like the joycon mouse, flatpak support (no hwaccel), SDL2 etc 
 
-**[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update RetroPie (now with binary installs), Apt Packages, Dolphin, and other Megascript Apps (check this frequently!) 
+**[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update system (apt) packages, flatpaks (if any), and emulators and apps installed via the Megascript (check this frequently!) 
 
-**[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: stream games from your PC (NVIDIA GPUS use Geforce Experience on Windows (or Sunshine on Linux) AMD GPUS use Sunshine on Windows/Linux)! 
+**[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: Stream games from your PC (NVIDIA GPUs use GeForce Experience on Windows (or Sunshine on Linux) AMD GPUs use Sunshine on Windows/Linux)! 
 
-**[Discord (Webcord)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh)**: Discord Web App 
+**[Discord (Webcord)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh)**: Discord Web App made in Electron 
 
-**[Install desktop themes](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/ocs-url.sh)**: Script to compile ocs-url to enable the Install button on the Pling website 
+**[Install desktop themes](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/ocs-url.sh)**: Script to compile ocs-url to enable the Install button on the Pling websites 
 
 **[Box64](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh)**: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems 
 
@@ -29,11 +29,13 @@ You're in luck - we've got a Discord server: <Br>
 
 **[SM64Port](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SM64.sh)**: A native port of the classic game for the N64 (requires a ROM) 
 
-**[Citra](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/citra.sh)**: 3DS emulator, now works on Bionic (18.04) and up! 
+**[Citra](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/citra.sh)**: 3DS emulator 
 
-**[MelonDS](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/melonDS.sh)**: DS emulator which aims at providing fast and accurate Nintendo DS emulation. Now works on Bionic (18.04) and up! 
+**[MelonDS](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/melonDS.sh)**: DS emulator which aims to provide fast and accurate Nintendo DS emulation. 
 
 **[SRB2](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2.sh)**: A 3D open-source Sonic the Hedgehog fangame built using a modified version of Doom 
+
+**[SRB2Kart](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2Kart.sh)**: A kart racing game using SRB2 as a base 
 
 **[RetroPie](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/retropie_auto.sh)**: Powerful frontend for both emulators and native programs alike 
 
@@ -45,12 +47,12 @@ You're in luck - we've got a Discord server: <Br>
 
 **[SuperTuxKart](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/supertuxkart.sh)**: SuperTuxKart is a free kart racing game. It focuses on fun and not on realistic kart physics. Instructions can be found on the in-game help page. 
 
-**[SRB2Kart](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2Kart.sh)**: A kart racing game based on the 3D Sonic the Hedgehog fangame SRB2 
-
 ## IDE
 **[Thonny Python IDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/thonny.sh)**: Thonny is an integrated development environment for Python that is designed for beginners 
 
-**[VSCode](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/vscode.sh)**: Source code editor with many features 
+**[VSCode](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/vscode.sh)**: Code editor redefined & optimized for building/debugging modern web + cloud applications 
+
+**[Sublime Text](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/sublime-text.sh)**: Sublime Text is a sophisticated text editor for code, markup and prose 
 
 ## Extras
 **[AntiMicroX](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/antimicrox.sh)**: A graphical program used to map gamepad keys to keyboard, mouse, scripts and macros. 
@@ -74,7 +76,7 @@ You're in luck - we've got a Discord server: <Br>
 
 **[Openbox](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/openbox.sh)**: (Warning this script is experimental) Openbox is a free, stacking window manager for the X Window System 
 
-**[Ukui Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/ukui.sh)**: UKUI provides a simpler and more enjoyable experience for browsing, searching and managing your computer. 
+**[UKUI Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/ukui.sh)**: UKUI provides a simpler and more enjoyable experience for browsing, searching and managing your computer. 
 
 **[Unity Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/unity.sh)**: Unity is a graphical shell for the GNOME desktop environment originally developed by Canonical Ltd. for its Ubuntu operating system 
 
