@@ -50,7 +50,7 @@ You're in luck - we've got a Discord server: <Br>
 ## IDE
 **[Thonny Python IDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/thonny.sh)**: Thonny is an integrated development environment for Python that is designed for beginners 
 
-**[VSCode](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/vscode.sh)**: Code editor redefined & optimized for building/debugging modern web + cloud applications 
+**[VSCode](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/vscode.sh)**: Code editor redefined and optimized for building/debugging modern web + cloud applications 
 
 **[Sublime Text](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/sublime-text.sh)**: Sublime Text is a sophisticated text editor for code, markup and prose 
 
