@@ -10,7 +10,7 @@ This function saves the `jetson_model` and `architecture` variables for use with
 `jetson_model` contains one of: tegra-2, tegra-3, tegra-4, tegra-x1, tegra-x2, xavier or an empty string <br>
 refer to the [box64.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh) script for a good use of the jetson_model type to change cmake options when configuring box64 <br>
 
-`architecture` contains the cpu type: aarch64, x86_64, i386, etc <br>
+`dpkg_architecture` contains the main dpkg cpu type: arm64, armhf, i386, amd64, etc<br>
 refer to the [edex-ui.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/edex-ui.sh) script for a good example of architecture variable in action
 
 #### userinput_func
