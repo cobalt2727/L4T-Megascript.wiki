@@ -5,7 +5,7 @@ Every script in this repo can be used as reference material for [how to write to
 
 ## The available functions
 ### `error`
-This function is used to stop a script and write a line of red text to the terminal if a particular command repots an error code (like if a `make install` fails).<br>
+This function is used to stop a script and write a line of red text to the terminal if a particular command reports an error code (like if a `make install` fails).<br>
 If a script errors, the log files for running that script can be optionally send to our [Discord](https://discord.gg/abgW2AG87Z) in a channel with message history turned off for everyone except staff.<br>
 Usage is as follows:
 ```bash
