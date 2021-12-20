@@ -9,7 +9,7 @@ A few of the most important functions are detailed below
 
 ### `error`
 This function is used to stop a script and write a line of red text to the terminal if a particular command reports an error code (like if a `make install` fails).<br>
-If a script errors, the log files for running that script can be optionally send to our [Discord](https://discord.gg/abgW2AG87Z) in a channel with message history turned off for everyone except staff.<br>
+If a script errors, the log files for running that script can be optionally sent to our [Discord](https://discord.gg/abgW2AG87Z) in a channel with message history turned off for everyone except staff.<br>
 Usage is as follows:
 ```bash
 sudo apt install exampleprogramname || error "something is wrong with the user's repositories, or their internet dropped out while installing a dependency"
