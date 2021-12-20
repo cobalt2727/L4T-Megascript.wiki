@@ -5,10 +5,11 @@ Every script in this repo can be used as reference material for [how to write to
 
 ## The available functions
 ### `error`
-This function is used to give the user the option to send errors to our [Discord](https://discord.gg/abgW2AG87Z) in a channel with message history turned off for everyone except staff.
+This function is used to stop a script and write a line of red text to the terminal if a particular command repots an error code (like if a `make install` fails).<br>
+If a script errors, the log files for running that script can be optionally send to our [Discord](https://discord.gg/abgW2AG87Z) in a channel with message history turned off for everyone except staff.<br>
 Usage is as follows:
 ```bash
-sudo apt install || error "something is wrong with the user's repositories, or their internet dropped out while installing a dependency"
+sudo apt install exampleprogramname || error "something is wrong with the user's repositories, or their internet dropped out while installing a dependency"
 # other stuff would go here
 make -j4 || error "cmake failed to complete"
 ```
