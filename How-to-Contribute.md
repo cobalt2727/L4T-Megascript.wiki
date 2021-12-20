@@ -4,6 +4,9 @@ Usually the scripts as part of the megascript start off with other developer doc
 Every script in this repo can be used as reference material for [how to write to a file as root](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/box64.sh#L53), [how to prompt the user for input](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/init.sh#L20), and many more examples throughout the scripts.
 
 ## The available functions
+All available functions can be found in the [functions.sh file](https://github.com/cobalt2727/L4T-Megascript/blob/master/functions.sh)<br>
+A few of the most important functions are detailed below
+
 ### `error`
 This function is used to stop a script and write a line of red text to the terminal if a particular command reports an error code (like if a `make install` fails).<br>
 If a script errors, the log files for running that script can be optionally send to our [Discord](https://discord.gg/abgW2AG87Z) in a channel with message history turned off for everyone except staff.<br>
