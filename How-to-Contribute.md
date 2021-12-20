@@ -1,10 +1,20 @@
-## How do I write a script?
+# How do I write a script?
 Usually the scripts as part of the megascript start off with other developer documentation at the repository of the game/application/program that you are trying to automate setting up.
 
-Every script in this repo can be used as reference material for [how to write to a file as root](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/box64.sh#L53), [how to prompt the user for input](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/init.sh#L20), and many more examples throughout the scripts
+Every script in this repo can be used as reference material for [how to write to a file as root](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/box64.sh#L53), [how to prompt the user for input](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/init.sh#L20), and many more examples throughout the scripts.
 
 ## The available functions
-#### get_system
+### `error`
+This function is used to give the user the option to send errors to our [Discord](https://discord.gg/abgW2AG87Z) in a channel with message history turned off for everyone except staff.
+Usage is as follows:
+```bash
+sudo apt install || error "something is wrong with the user's repositories, or their internet dropped out while installing a dependency"
+# other stuff would go here
+make -j4 || error "cmake failed to complete"
+```
+
+
+### `get_system`
 This function saves the `jetson_model` and `architecture` variables for use within the scripts: <br>
 
 `jetson_model` contains one of: tegra-2, tegra-3, tegra-4, tegra-x1, tegra-x2, xavier or an empty string <br>
@@ -13,19 +23,44 @@ refer to the [box64.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master
 `dpkg_architecture` contains the main dpkg cpu type: arm64, armhf, i386, amd64, etc<br>
 refer to the [edex-ui.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/edex-ui.sh) script for a good example of architecture variable in action
 
-#### userinput_func
+
+### `package_available`
+The L4T Megascript primarily targets Ubuntu 18.04, since that's what Nvidia and the Switchroot team both officially support, but if you'll look over the code you'll see we believe it's important to support future Ubuntu revisions going forward. In 18.04, `qt5-default` is a package that sets Qt5 to be the default Qt version, as well as providing a default configuration for `qtchooser`. It's needed for a few of our scripts; however, it doesn't exist in Ubuntu versions higher than 20.04.
+To speed up useless attempts at installing a program that doesn't exist, the [ocs-url script](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/ocs-url.sh#L10) uses this function to see if `qt5-default` is available, then only installs it if it _can_ be installed.
+```bash
+package_available qt5-default
+if [[ $? == "0" ]]; then
+  sudo apt install -y qt5-default || error "Failed to install dependencies"
+fi
+```
+
+
+### `ppa_installer` and `ppa_purger`
+These functions simply automate the yes/no response to adding or removing a PPA (and in the case of removing a PPA, our `ppa_purger` also removes the PPA's packages with it).
+For example, instead of
+```bash
+sudo add-apt-repository ppa:theofficialgman/opt-qt-5.15.2-bionic-arm
+```
+we use the following (syntax is the same for `ppa_purger`):
+```bash
+ppa_name="theofficialgman/opt-qt-5.15.2-bionic-arm" && ppa_installer
+```
+
+
+### `userinput_func`
 This function prompts the user for input through a GUI (zenity) or CLI (dialog) interface.<br>
 Its easiest to explain through an example usecase so one is given below:
-> 
-    description="This is an example of how to get user input.\
-    \nYou can print to multiple lines as shown here.
-    \n\n The table below can contain list of desired options that are passed as the variable `output`"
-    table=("yes" "no" "maybe")
-    userinput_func "$description" "${table[@]}"
-    if [[ $output == "yes" ]]; then
-      echo "You chose yes"
-    elif [[ $output == "no" ]]; then
-      echo "You chose no"
-    elif [[ $output == "maybe" ]]; then
-     echo "What do you mean maybe? "
-    fi
+```bash
+description="This is an example of how to get user input.\
+\nYou can print to multiple lines as shown here.
+\n\n The table below can contain list of desired options that are passed as the variable `output`"
+table=("yes" "no" "maybe")
+userinput_func "$description" "${table[@]}"
+if [[ $output == "yes" ]]; then
+  echo "You chose yes"
+elif [[ $output == "no" ]]; then
+  echo "You chose no"
+elif [[ $output == "maybe" ]]; then
+  echo "What do you mean maybe? "
+fi
+```
