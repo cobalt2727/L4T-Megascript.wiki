@@ -6,6 +6,12 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
     Join the <img src="https://img.shields.io/discord/719014537277210704.svg?color=7289da&label=Discord%20server&logo=discord" alt="Join the Discord server"></a>
 
 ### Below is a list of supported Megascript install scripts with a short description and link to the source.
+[Games and Emulators](https://github.com/cobalt2727/L4T-Megascript/wiki#games-and-emulators)
+[Scripts]((https://github.com/cobalt2727/L4T-Megascript/wiki#scripts)
+[Games And Emulators]((https://github.com/cobalt2727/L4T-Megascript/wiki#games-and-emulators)
+[IDE]((https://github.com/cobalt2727/L4T-Megascript/wiki#IDE)
+[Extras]((https://github.com/cobalt2727/L4T-Megascript/wiki#extras)
+[Desktop Environments]((https://github.com/cobalt2727/L4T-Megascript/wiki#desktop-environments)
 ## Scripts
 **[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like the joycon mouse, flatpak support (no hwaccel), SDL2 etc 
 
