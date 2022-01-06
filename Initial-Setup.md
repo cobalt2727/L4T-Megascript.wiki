@@ -13,7 +13,7 @@ If you are using a Nintendo Switch on L4T Ubuntu 3.4.0 or newer, you already hav
 5\. Boot your Switch and you will have the L4T Megascript in your applications list, which you can select to run the Megascript. <br>
 
 ### Option B (works for [Jetson Nano](https://developer.nvidia.com/buy-jetson?product=jetson_nano) users, [Switchroot Focal](https://download.azka.li/nightly/focal/) beta testers, and most likely other Tegra hardware in Ubuntu - run the Megascript directly from the terminal just once and get an app icon for future launches):
-Boot L4T on your Switch and open a terminal (Ctrl + Alt + T or open `Terminal` from the app list), then copy and paste the following command to automatically update dependencies and run the Megascript: (Hint: We've got a headless mode! If running over SSH with no display, remove "gui")
+Boot L4T on your device and open a terminal (Ctrl + Alt + T or open `Terminal` from the app list), then copy and paste the following command to automatically update dependencies and run the Megascript: (Hint: We've got a headless mode! If running over SSH with no display, remove "gui")
 >
     bash <( wget -O - https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor2.sh ) "gui"
 
