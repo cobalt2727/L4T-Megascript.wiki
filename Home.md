@@ -27,15 +27,17 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 ## Games And Emulators
 **[Dolphin](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/dolphin/main.sh)**: Gamecube and Wii emulator, latest development version 
 
-**[MultiMC (Minecraft Java)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh)**: Mincraft Launcher, Instance, and Mod Manager 
+**[MultiMC (Minecraft Java)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh)**: Minecraft Launcher, Instance, and Mod Manager 
 
 **[Minecraft Bedrock](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft-bedrock-appimage.sh)**: Android Minecraft Bedrock Version. Ownership of the Android Version Required (1.16.X and up for ARM64 only systems) 
+
+**[Metaforce](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/metaforce.sh)**: An attempt to recreate the engine for Retro Studios' GameCube/Wii games, currently only supports Metroid Prime 1 with keyboard controls or a Wii U Gamecube Adapter 
 
 **[SM64Port](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SM64.sh)**: A native port of the classic game for the N64 (requires a ROM) 
 
 **[Citra](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/citra.sh)**: 3DS emulator 
 
-**[MelonDS](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/melonDS.sh)**: DS emulator which aims to provide fast and accurate Nintendo DS emulation. 
+**[MelonDS](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/melonDS.sh)**: DS emulator which aims to provide fast and accurate Nintendo DS emulation 
 
 **[SRB2](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2.sh)**: A 3D open-source Sonic the Hedgehog fangame built using a modified version of Doom 
 
@@ -59,7 +61,7 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 **[Sublime Text](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/sublime-text.sh)**: Sublime Text is a sophisticated text editor for code, markup and prose 
 
 ## Extras
-**[AntiMicroX](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/antimicrox.sh)**: A graphical program used to map gamepad keys to keyboard, mouse, scripts and macros. 
+**[AntiMicroX](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/antimicrox.sh)**: A graphical program used to map gamepad keys to keyboard, mouse, scripts and macros 
 
 **[Barrier](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/barrier.sh)**: Share your mouse and keyboard between multiple computers 
 
@@ -70,19 +72,19 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 ## Desktop Environments
 **[Budgie Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/budgie.sh)**: Budgie's design emphasizes simplicity, minimalism and elegance 
 
-**[Cinnamon Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/cinnamon.sh)**: (Warning this script is experimental) Cinnamon is a free and open-source desktop environment for the X Window System that derives from GNOME 3 but follows traditional desktop metaphor conventions. 
+**[Cinnamon Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/cinnamon.sh)**: (WARNING - this script is experimental) Cinnamon is a free and open-source desktop environment for the X Window System that derives from GNOME 3 but follows traditional desktop metaphor conventions 
 
-**[Gnome Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/gnome.sh)**: GNOME is a free and open-source desktop environment for Unix-like operating systems. 
+**[Gnome Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/gnome.sh)**: GNOME is a free and open-source desktop environment for Unix-like operating systems 
 
-**[LXDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/lxde.sh)**: (Warning this script is experimental) LXDE is a free desktop environment with comparatively low resource requirements 
+**[LXDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/lxde.sh)**: (WARNING - this script is experimental) LXDE is a free desktop environment with comparatively low resource requirements 
 
-**[Mate Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/mate.sh)**: (Warning this script is experimental) An Argentine user of Arch Linux started the MATE project to fork and continue GNOME 2 in response to the negative reception of GNOME 3, which had replaced its traditional taskbar with GNOME Shell. 
+**[Mate Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/mate.sh)**: (WARNING - this script is experimental) An Argentine user of Arch Linux started the MATE project to fork and continue GNOME 2 in response to the negative reception of GNOME 3, which had replaced its traditional taskbar with GNOME Shell 
 
-**[Openbox](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/openbox.sh)**: (Warning this script is experimental) Openbox is a free, stacking window manager for the X Window System 
+**[Openbox](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/openbox.sh)**: (WARNING - this script is experimental) Openbox is a free, stacking window manager for the X Window System 
 
-**[UKUI Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/ukui.sh)**: UKUI provides a simpler and more enjoyable experience for browsing, searching and managing your computer. 
+**[UKUI Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/ukui.sh)**: UKUI provides a simpler and more enjoyable experience for browsing, searching and managing your computer 
 
 **[Unity Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/unity.sh)**: Unity is a graphical shell for the GNOME desktop environment originally developed by Canonical Ltd. for its Ubuntu operating system 
 
-**[XFCE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/xfce.sh)**: XFCE aims to be fast and lightweight while still being visually appealing and easy to use. 
+**[XFCE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/xfce.sh)**: XFCE aims to be fast and lightweight while still being visually appealing and easy to use 
 
