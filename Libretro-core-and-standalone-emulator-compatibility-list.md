@@ -116,8 +116,10 @@
 ### PlayStation 2
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------- |
-| PCSX2 (standalone) | Doesn't exist on ARM | Lang Kasempo | 17 Sep 20 
+| PCSX2 (standalone) | Doesn't exist on ARM | Lang Kasempo | 17 Sep 20 |
 | Play! PS2 Emulator | Builds (emulation broken) | Lang Kasempo | 29 Oct 20 |
+| DobieStation | Slow, but it [builds](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/dobiestation.sh), won't get a Megascript entry until it can do `sudo make install` or we set up desktop files ourselves | Cobalt | 15 Jan 22
+
 ### PlayStation Portable 
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------- |
