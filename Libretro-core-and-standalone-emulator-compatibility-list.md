@@ -111,7 +111,7 @@
 | Emulator name | Current status | Tester | Date    |
 | ------------- | ------------- | --------- | ------
 | lr-pcsx-rearmed | Builds | gman | 17 Sep 20 
-| Duckstation | [Builds](https://github.com/stenzek/duckstation#linux-1), won't get a Megascript entry until it can do **sudo make install** | Cobalt | 30 Aug 21
+| Duckstation | [Builds](https://github.com/stenzek/duckstation#linux-1), won't get a Megascript entry until it can do `sudo make install` or we set up desktop files ourselves | Cobalt | 30 Aug 21
 | lr-duckstation | Builds | Cobalt | 30 Aug 21
 ### PlayStation 2
 | Emulator name | Current status | Tester | Date    |
@@ -147,6 +147,11 @@
 | ------------- | ------------- | --------- | ------- |
 | dolphin | Builds (install from megascript instead of RetroPie for optimizations) | gman | 17 Sep 20 
 | lr-dolphin | Builds (Outdated, not recommended) | gman (personal bias added by Cobalt) | 17 Sep 20 (28 Nov 20)
+
+### Xbox 
+| Emulator name | Current status | Tester | Date    |
+| ------------- | ------------- | --------- | ------
+| Xemu | [Builds](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/xemu.sh), won't get a Megascript entry until it can do `sudo make install` or we set up desktop files ourselves | Cobalt | 15 Jan 22
 
 <br>
 Feel free to stop by in the Discord and add your own results if they conflict with what's already here!
