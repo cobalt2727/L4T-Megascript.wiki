@@ -71,6 +71,8 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[PrusaSlicer](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/prusaslicer.sh)**: PrusaSlicer is an open-source, feature-rich, frequently updated tool for 3D Printing 
 
+**[WPS Office](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/wps-office.sh)**: WPS (Writer, Presentation, and Spreadsheets) is a very polished and modern feeling office suite similar to Microsoft office. 
+
 ## Desktop Environments
 **[Budgie Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/budgie.sh)**: Budgie's design emphasizes simplicity, minimalism and elegance 
 
