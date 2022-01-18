@@ -15,4 +15,4 @@ Since barrier.sh is in another subfolder, to run that, you'd do something like:
 >
     bash <( curl https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/helper.sh ) "scripts/extras/barrier.sh"
 
-And obviously you need both bash and curl installed for these to work - the scripts should in most cases install everything else themselves.
+And obviously you need both `bash` and `curl` installed via `sudo apt install` for these to work - the scripts should in most cases install everything else themselves.
