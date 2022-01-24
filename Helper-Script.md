@@ -1,6 +1,6 @@
 ## Documentation
 
-The [helper.sh](../../blob/master/helper.sh) file is here to help people easily run just one component of the megascript in their own setups (or even other projects! Just make sure to credit us somewhere).
+The [helper.sh](../blob/master/helper.sh) file is here to help people easily run just one component of the megascript in their own setups (or even other projects! Just make sure to credit us somewhere).
 
 Its also helpful for testing/debugging one script.
 
