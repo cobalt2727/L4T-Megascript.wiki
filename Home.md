@@ -88,7 +88,5 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[UKUI Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/ukui.sh)**: UKUI provides a simpler and more enjoyable experience for browsing, searching and managing your computer 
 
-**[Unity Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/unity.sh)**: Unity is a graphical shell for the GNOME desktop environment originally developed by Canonical Ltd. for its Ubuntu operating system 
-
 **[XFCE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/xfce.sh)**: XFCE aims to be fast and lightweight while still being visually appealing and easy to use 
 
