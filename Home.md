@@ -10,6 +10,7 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 [Games And Emulators](https://github.com/cobalt2727/L4T-Megascript/wiki#games-and-emulators)
 [IDE](https://github.com/cobalt2727/L4T-Megascript/wiki#IDE)
 [Extras](https://github.com/cobalt2727/L4T-Megascript/wiki#extras)
+[Scripts](https://github.com/cobalt2727/L4T-Megascript/wiki#scripts)
 [Desktop Environments](https://github.com/cobalt2727/L4T-Megascript/wiki#desktop-environments)
 ## Scripts
 **[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like the joycon mouse, flatpak support (no hwaccel), SDL2, etc 
@@ -71,7 +72,10 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[PrusaSlicer](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/prusaslicer.sh)**: PrusaSlicer is an open-source, feature-rich, frequently updated tool for 3D Printing 
 
-**[WPS Office](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/wps-office.sh)**: WPS (Writer, Presentation, and Spreadsheets) is a very polished and modern feeling office suite similar to Microsoft office. 
+**[WPS Office](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/wps-office.sh)**: WPS (Writer, Presentation, and Spreadsheets) is a very polished and modern feeling office suite similar to Microsoft office 
+
+## Scripts
+**[Aegisub](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/aegisub.sh)**: Cross-platform advanced subtitle editor 
 
 ## Desktop Environments
 **[Budgie Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/budgie.sh)**: Budgie's design emphasizes simplicity, minimalism and elegance 
