@@ -17,6 +17,7 @@ Boot L4T on your device and open a terminal (Ctrl + Alt + T or open `Terminal` f
 >
     bash <( wget -O - https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor2.sh ) "gui"
 
+Note: do **not** run this command with `sudo` - the script will prompt for admin access as needed.
 
 ## An `L4T Megascript` application will be added to your system when you run the Megascript for the first time.
 This can be found at `/usr/share/applications/` if you want to remove our .desktop file later, for any reason.
