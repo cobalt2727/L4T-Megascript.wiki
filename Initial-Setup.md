@@ -32,7 +32,7 @@ Here's all the options included in that:
 <br>
 ## Flatpak Setup+Fix
 Workaround permissions issues due to options not supported in L4T Kernel <br>
-Note that Flatpak applications (and Snaps) apparently have no hardware acceleration on Tegra platforms, so do NOT use them for anything complex like games (and we don't recommend that you use Snaps [at all](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh#L24)) <br>
+Note that Flatpak applications (and Snaps) apparently have no hardware acceleration on Tegra platforms, so do NOT use them for anything complex like games (and we don't recommend that you use Snaps [at all](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh#L30)) <br>
 
 ## Joy-Con Mouse
 Lets you use the Joy-Cons as - you guessed it - a mouse/keyboard. <Br>
