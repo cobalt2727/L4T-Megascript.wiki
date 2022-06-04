@@ -82,7 +82,7 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Cinnamon Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/cinnamon.sh)**: (WARNING - this script is experimental) Cinnamon is a free and open-source desktop environment for the X Window System that derives from GNOME 3 but follows traditional desktop metaphor conventions 
 
-**[Gnome Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/gnome.sh)**: GNOME is a free and open-source desktop environment for Unix-like operating systems 
+**[Gnome Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/gnome.sh)**: (WARNING - this script is experimental) GNOME is a free and open-source desktop environment for Unix-like operating systems 
 
 **[LXDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/lxde.sh)**: (WARNING - this script is experimental) LXDE is a free desktop environment with comparatively low resource requirements 
 
