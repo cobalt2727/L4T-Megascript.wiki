@@ -10,7 +10,6 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 [Games And Emulators](https://github.com/cobalt2727/L4T-Megascript/wiki#games-and-emulators)
 [IDE](https://github.com/cobalt2727/L4T-Megascript/wiki#IDE)
 [Extras](https://github.com/cobalt2727/L4T-Megascript/wiki#extras)
-[Scripts](https://github.com/cobalt2727/L4T-Megascript/wiki#scripts)
 [Desktop Environments](https://github.com/cobalt2727/L4T-Megascript/wiki#desktop-environments)
 ## Scripts
 **[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like the joycon mouse, flatpak support (no hwaccel), SDL2, etc 
@@ -24,6 +23,8 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 **[Install custom themes](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/custom-theme-toolbox.sh)**: Script to compile ocs-url to enable Install buttons on the Pling store and sync QT/GTK theming w/ QT5CT 
 
 **[Box64](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh)**: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems 
+
+**[Aegisub](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/aegisub.sh)**: Cross-platform advanced subtitle editor 
 
 ## Games And Emulators
 **[Dolphin](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/dolphin/main.sh)**: Gamecube and Wii emulator, latest development version 
@@ -69,9 +70,6 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 **[Barrier](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/barrier.sh)**: Share your mouse and keyboard between multiple computers 
 
 **[ALL THE SHOVELWARE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/almost_nineteen_entire_gigabytes_of_shovelware.sh)**: (WARNING: THIS IS LIKE 19 GB) Literally just installs all packages starting with games 
-
-## Scripts
-**[Aegisub](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/aegisub.sh)**: Cross-platform advanced subtitle editor 
 
 ## Desktop Environments
 **[Budgie Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/budgie.sh)**: Budgie's design emphasizes simplicity, minimalism and elegance 
