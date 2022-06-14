@@ -17,6 +17,8 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update system (apt) packages, flatpaks (if any), and emulators and apps installed via the Megascript (check this frequently!) 
 
+**[Pi-Apps](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/pi-apps.sh)**: The most popular app store for Raspberry Pi computers (now mostly compatible with Nvidia Jetson and Nintendo Switch). 100% free, open-source and written in shell scripts. 
+
 **[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: Stream games from your PC (NVIDIA GPUs use GeForce Experience on Windows (or Sunshine on Linux) AMD GPUs use Sunshine on Windows/Linux)! 
 
 **[Install custom themes](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/custom-theme-toolbox.sh)**: Script to compile ocs-url to enable Install buttons on the Pling store and sync QT/GTK theming w/ QT5CT 
