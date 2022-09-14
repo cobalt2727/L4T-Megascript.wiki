@@ -28,6 +28,8 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Aegisub](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/aegisub.sh)**: Cross-platform advanced subtitle editor 
 
+**[LibreOffice Suite](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/libreoffice.sh)**: LibreOffice is a powerful and free office suite used by millions of people around the world to help you unleash your creativity and enhance your productivity. 
+
 ## Games And Emulators
 **[Dolphin](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/dolphin/main.sh)**: Gamecube and Wii emulator, latest development version 
 
