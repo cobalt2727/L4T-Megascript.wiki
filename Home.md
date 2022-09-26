@@ -12,7 +12,7 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 [Extras](https://github.com/cobalt2727/L4T-Megascript/wiki#extras)
 [Desktop Environments](https://github.com/cobalt2727/L4T-Megascript/wiki#desktop-environments)
 ## Scripts
-**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like the joycon mouse, flatpak support (no hwaccel), SDL2, etc 
+**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like the joycon mouse, SDL2, updated build repos, etc 
 
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update system (apt) packages, flatpaks (if any), and emulators and apps installed via the Megascript (check this frequently!) 
 
