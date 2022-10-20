@@ -14,13 +14,13 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 ## Scripts
 **[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like the joycon mouse, SDL2, updated build repos, etc 
 
-**[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update system (apt) packages, flatpaks (if any), and emulators and apps installed via the Megascript (check this frequently!) 
+**[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update/fix system packages and programs installed via the Megascript (run this frequently!) 
 
 **[Pi-Apps](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/pi-apps.sh)**: An additional 150+ apps compatible with L4T. The most popular app store for ARM computers. 
 
 **[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: Stream games from your PC (NVIDIA GPUs use GeForce Experience on Windows (or Sunshine on Linux) AMD GPUs use Sunshine on Windows/Linux)! 
 
-**[Install custom themes](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/custom-theme-toolbox.sh)**: Script to compile ocs-url to enable Install buttons on the Pling store and sync QT/GTK theming w/ QT5CT 
+**[Install custom themes](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/custom-theme-toolbox.sh)**: Script to build ocs-url to enable Install buttons on the Pling store and auto sync QT/GTK themes 
 
 **[Box64](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh)**: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems 
 
@@ -33,9 +33,9 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[MultiMC (Minecraft Java)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh)**: Minecraft Launcher, Instance, and Mod Manager 
 
-**[Minecraft Bedrock](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft-bedrock-appimage.sh)**: Android Minecraft Bedrock Version. Ownership of the Android Version Required (1.16.X and up for ARM64 only systems) 
+**[Minecraft Bedrock](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft-bedrock-appimage.sh)**: Android Minecraft Bedrock version. Ownership of the Google Play version required (1.16.X and up for ARM64 only systems) 
 
-**[Metaforce](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/metaforce.sh)**: (WARNING - this script is experimental) An attempt to recreate the engine for Retro Studios' GameCube/Wii games, currently only supports Metroid Prime 1 with keyboard controls or a Wii U Gamecube Adapter 
+**[Metaforce](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/metaforce.sh)**: (WARNING - this script is experimental) An attempt to recreate the engine for Retro Studios' GameCube/Wii games, currently only supports Metroid Prime 1 with KB/M controls or a Wii U GC Adapter 
 
 **[OpenMW](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/openmw.sh)**: An open source re-implementation and extension of the Gamebryo engine for Morrowind. 
 
