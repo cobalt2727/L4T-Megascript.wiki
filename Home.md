@@ -8,7 +8,7 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 ### Below is a list of supported Megascript install scripts with a short description and link to the source.
 [Scripts](https://github.com/cobalt2727/L4T-Megascript/wiki#scripts)
 [Games And Emulators](https://github.com/cobalt2727/L4T-Megascript/wiki#games-and-emulators)
-[IDE](https://github.com/cobalt2727/L4T-Megascript/wiki#IDE)
+[Development](https://github.com/cobalt2727/L4T-Megascript/wiki#development)
 [Extras](https://github.com/cobalt2727/L4T-Megascript/wiki#extras)
 [Desktop Environments](https://github.com/cobalt2727/L4T-Megascript/wiki#desktop-environments)
 ## Scripts
@@ -61,12 +61,14 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Xemu](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/xemu.sh)**: Original Xbox emulator 
 
-## IDE
-**[Thonny Python IDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/thonny.sh)**: Thonny is an integrated development environment for Python that is designed for beginners 
+## Development
+**[Thonny Python IDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/thonny.sh)**: Thonny is an integrated development environment for Python that is designed for beginners 
 
-**[VSCode](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/vscode.sh)**: Code editor redefined and optimized for building/debugging modern web + cloud applications 
+**[VSCode](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/vscode.sh)**: Code editor redefined and optimized for building/debugging modern web + cloud applications 
 
-**[Sublime Text](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/IDE/sublime-text.sh)**: Sublime Text is a sophisticated text editor for code, markup and prose 
+**[Sublime Text](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/sublime-text.sh)**: Sublime Text is a sophisticated text editor for code, markup and prose 
+
+**[Github CLI](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/github-cli.sh)**: GitHub's official command line tool 
 
 ## Extras
 **[AntiMicroX](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/antimicrox.sh)**: A graphical program used to map gamepad keys to keyboard, mouse, scripts and macros 
