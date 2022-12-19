@@ -26,14 +26,16 @@ git clone https://github.com/torvalds/linux || error_user "Your internet isn't w
 
 
 ### `get_system`
-This function saves the `jetson_model` and `architecture` variables for use within the scripts: <br>
+This function saves the `jetson_model` and `architecture` variables for use within the scripts. <br>
+Currently it's automatically called for ALL scripts, so you don't need to manually run it, but take note of the variables below that are available to you: <br>
 
 `jetson_model` contains one of: tegra-2, tegra-3, tegra-4, tegra-x1, tegra-x2, xavier or an empty string <br>
 refer to the [box64.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh) script for a good use of the jetson_model type to change cmake options when configuring box64 <br>
 
-`dpkg_architecture` contains the main dpkg cpu type: arm64, armhf, i386, amd64, etc<br>
-refer to the [edex-ui.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/edex-ui.sh) script for a good example of architecture variable in action
+`dpkg_architecture` (Debian-Ubuntu exclusive) contains the main userspace CPU type: arm64, armhf, i386, amd64, etc<br>
+`architecture` (works across all Linux distros, Fedora included) contains the actual native CPU architecture: aarch64, armv7l, armv6l, x86_64, i386, etc<br>
 
+refer to the [discord.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh) script for a good example of the `dpkg_architecture` and `architecture` variables in action - note that `dpkg_architecture` was used on the Debian/Ubuntu side to achieve parity with how Webcord's releases are named by architecture.
 
 ### `package_available`
 The L4T Megascript primarily targets Ubuntu 18.04, since that's what Nvidia and the Switchroot team both officially support, but if you'll look over the code you'll see we believe it's important to support future Ubuntu revisions going forward. In 18.04, `qt5-default` is a package that sets Qt5 to be the default Qt version, as well as providing a default configuration for `qtchooser`. It's needed for a few of our scripts; however, it doesn't exist in Ubuntu versions higher than 20.04.
