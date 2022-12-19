@@ -18,6 +18,13 @@ make -j4 || error "cmake failed to complete"
 ```
 
 
+### `error_user`
+Like the `error` function, with the difference being that it's usually for a problem on the end user's side of things and as such should NOT have the error log sent to us.<br>
+```bash
+git clone https://github.com/torvalds/linux || error_user "Your internet isn't working or a firewall is blocking access to GitHub!"
+```
+
+
 ### `get_system`
 This function saves the `jetson_model` and `architecture` variables for use within the scripts: <br>
 
@@ -35,6 +42,8 @@ To speed up useless attempts at installing a program that doesn't exist, the [oc
 package_available qt5-default
 if [[ $? == "0" ]]; then
   sudo apt install -y qt5-default || error "Failed to install dependencies"
+else
+  echo "qt5-default does not exist on this system"
 fi
 ```
 
@@ -48,6 +57,22 @@ sudo add-apt-repository ppa:theofficialgman/opt-qt-5.15.2-bionic-arm
 we use the following (syntax is the same for `ppa_purger`):
 ```bash
 ppa_name="theofficialgman/opt-qt-5.15.2-bionic-arm" && ppa_installer
+```
+
+
+### `PPA_check`
+This tool checks to see if a PPA is compatible with the user's OS version. Use it in scripts with caution.
+Bear in mind that:
+1. this currently doesn't take into account that PPAs may have broken builds for your particular OS release
+2. packages available (and unbroken!) may not be the same across all architectures - check the PPA first.
+```bash
+if PPA_check; then
+  ppa_name="theofficialgman/opt-qt-5.15.2-bionic-arm" && ppa_installer
+else
+  #this generally should not error, but a workaround should be written up
+  echo "PPA not available for your OS, doing other stuff instead..."
+  #other stuff
+fi
 ```
 
 
