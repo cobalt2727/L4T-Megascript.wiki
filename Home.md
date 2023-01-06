@@ -20,7 +20,7 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update/fix system packages and programs installed via the Megascript (run this frequently!) 
 
-**[Pi-Apps](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/pi-apps.sh)**: An additional 150+ apps compatible with L4T. The most popular app store for ARM computers. 
+**[Pi-Apps](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/pi-apps.sh)**: An appstore containing 150+ apps compatible with L4T. The most popular app store for ARM computers. 
 
 **[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: Stream games from your PC (NVIDIA GPUs use GeForce Experience on Windows (or Sunshine on Linux) AMD GPUs use Sunshine on Windows/Linux)! 
 
