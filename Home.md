@@ -16,8 +16,6 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 [Extras](https://github.com/cobalt2727/L4T-Megascript/wiki#extras)
 [Desktop Environments](https://github.com/cobalt2727/L4T-Megascript/wiki#desktop-environments)
 ## Scripts
-**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like Flatpak support, modern SDL2 2.26, updated build repos, etc 
-
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update/fix system packages and programs installed via the Megascript (run this frequently!) 
 
 **[Pi-Apps](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/pi-apps.sh)**: An appstore containing 150+ apps compatible with L4T. The most popular app store for ARM computers. 
@@ -33,6 +31,10 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 **[Aegisub](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/aegisub.sh)**: Cross-platform advanced subtitle editor 
 
 **[LibreOffice Suite](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/libreoffice.sh)**: LibreOffice is a powerful and free office suite used by millions of people around the world to help you unleash your creativity and enhance your productivity. 
+
+**[htop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/htop.sh)**: A useful command line utility for viewing cpu/thread usage and frequency 
+
+**[neofetch](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/neofetch.sh)**: Neofetch displays information about your operating system, software and hardware in an aesthetic and visually pleasing way. 
 
 ## Games And Emulators
 **[Dolphin](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/dolphin/main.sh)**: Gamecube and Wii emulator, latest development version 
