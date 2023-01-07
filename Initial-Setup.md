@@ -6,11 +6,9 @@ https://wiki.switchroot.org/en/Linux/Ubuntu-Install-Guide
 ## Install/Run the Megascript
 If you are using a Nintendo Switch on L4T Ubuntu 3.4.0 or newer, you already have the L4T Megascript. Search your applications list for the <img src="https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/assets/L4T_Megascript-logo-transparent.png" width="30"> icon.
 ### Option A (no terminal use needed, update to L4T 3.4.0+ for use on Nintendo Switch only - not applicable to other Tegra hardware):
-1\. If you're already using 3.4.0, go directly to step 4. However, if you're on an older version (3.3.0 or lower), download the [3.4.0 Update Files](https://download.switchroot.org/ubuntu/switchroot-ubuntu-3.4.0-update_only-2021-07-23.7z) <br>
-2\. Remove /bootloader/ini/01-ubuntu.ini file from the fat32 partition on sdcard.  
-3\. Extract the update_only 7z file to the fat32 partition on your SD card (if you have no space, try removing all Ubuntu related files from the fat32 partition on your SD card, and try again).  
-4\. Dump joycon pairing info in hekate (if you haven't ever done so).  
-5\. Boot your Switch and you will have the L4T Megascript in your applications list, which you can select to run the Megascript. <br>
+1\. If you're already using 5.0.0, go directly to step 2. However, if you're on an older version (3.3.0 or lower), run the following in terminal `sudo apt update && sudo apt-get dist-upgrade`, update hekate to 6.0.1 or newer, and reboot. <br>
+2\. Dump joycon pairing info in hekate (if you haven't ever done so).  
+3\. Boot your Switch and you will have the L4T Megascript in your applications list, which you can select to run the Megascript. <br>
 
 ### Option B (works for [Jetson Nano](https://developer.nvidia.com/buy-jetson?product=jetson_nano) users, [Switchroot Focal](https://download.azka.li/nightly/focal/) beta testers, and most likely other Tegra hardware in Ubuntu - run the Megascript directly from the terminal just once and get an app icon for future launches):
 Boot L4T on your device and open a terminal (Ctrl + Alt + T or open `Terminal` from the app list), then copy and paste the following command to automatically update dependencies and run the Megascript: (Hint: We've got a headless mode! If running over SSH with no display, remove "gui")
