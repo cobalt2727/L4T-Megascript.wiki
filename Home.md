@@ -16,7 +16,7 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 [Extras](https://github.com/cobalt2727/L4T-Megascript/wiki#extras)
 [Desktop Environments](https://github.com/cobalt2727/L4T-Megascript/wiki#desktop-environments)
 ## Scripts
-**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like modern SDL2 2.26, updated build repos, etc 
+**[Initial Setup](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh)**: Installs many vital features like Flatpak support, modern SDL2 2.26, updated build repos, etc 
 
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update/fix system packages and programs installed via the Megascript (run this frequently!) 
 
