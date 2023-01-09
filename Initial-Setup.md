@@ -22,42 +22,25 @@ This can be found at `/usr/share/applications/` if you want to remove our .deskt
 <br>
 
 ### IMPORTANT NOTE IF YOU GET ERRORS INVOLVING TURUL REPOSITORIES <br>
-You are running an old and unsupported version of L4T Ubuntu, and should definitely update for the best experience. [Follow the steps above, Option A](https://github.com/cobalt2727/L4T-Megascript/wiki/Initial-Setup#option-a-no-terminal-use-needed-update-to-l4t-340-for-use-on-nintendo-switch-only---not-applicable-to-other-tegra-hardware)
+You are running an old and unsupported version of L4T Ubuntu, and should definitely update for the best experience. <br>
+First fix your apt repos by running `sudo sed -E -i 's/turul.canonical/ports.ubuntu/g' /etc/apt/sources.list` <br>
+[Then, follow the steps above, Option A](https://github.com/cobalt2727/L4T-Megascript/wiki/Initial-Setup#option-a-no-terminal-use-needed-update-to-l4t-340-for-use-on-nintendo-switch-only---not-applicable-to-other-tegra-hardware)
 <br>
-<br>
-We _**HIGHLY**_ recommend that you first run the initial setup script to ensure everything is in working order. <br>
-Here's all the options included in that:
-<br>
-## Flatpak Setup+Fix
+
+## Runonce Scripts
+A few additional scripts are run on first use of the L4T-Megascript to ensure everything is in working order. <br>
+Currently the scripts include:<br>
+
+### Flatpak Setup+Fix and GPU Hardware Acceleration for Tegra
 Workaround permissions issues due to options not supported in L4T Kernel <br>
-Note that Flatpak applications (and Snaps) apparently have no hardware acceleration on Tegra platforms, so do NOT use them for anything complex like games (and we don't recommend that you use Snaps [at all](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh#L30)) <br>
+Install custom Tegra BSP Flatpak for GPU hardware acceleration ([you can find the sources for that here](https://github.com/cobalt2727/L4T-Megascript/tree/master/assets/Flatpak)) <br>
+Snaps have no hardware acceleration and we don't recommend that you use Snaps [at all](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh#L30)) <br>
 
-## Joy-Con Mouse
-Lets you use the Joy-Cons as - you guessed it - a mouse/keyboard. <Br>
-Note: Joy-Cons, Switch Pro Controller, Dualshock 4 (wired only), XBox One Controller (wireless only), and Nintendo GameCube Controllers (when using the ToadKing Gamecube Driver) are currently supported. <Br>
+### SDL2
+Installs SDL2.26.1 Debian binaries compiled on Ubuntu Bionic (http://deb.debian.org/debian/pool/main/libs/libsdl2/libsdl2_2.26.1+dfsg-1.dsc).<Br>
 
-Default button configs for Joy-Cons/Pro Controller (other controllers similar): 
-| Button | Key |
-|------------- | ----- |
-| B | Left Click |
-| A | Right Click|
-| X | Middle Mouse Button|
-| L | Volume Down|
-| R | Volume Up  |
-|ZR| Brightness Up|
-|ZL| Brightness Down|
-|D-PAD| Keyboard Arrow Keys|
-|Screenshot| Turn the mouse off and on (leave off when playing games)| 
-|Home | Escape |
-|+| Enter |
-|-| Back |
-| Right Stick Click | F5 |
-| Left Stick XY | Mouse XY |
-| Right Stick XY | Scroll XY |
-## SDL2
-Installs SDL2.0.14 Debian binaries compiled on Switch hardware ([RetroPie SDL2.0.14 Fork](https://github.com/RetroPie/SDL/tree/retropie-2.0.14)). It's a _requirement_ for many games in the script (which is why it installs as part of the main L4T-Megascript as well as being included in the Initial Setup script.<Br>
-### The following programs (and many others!) require SDL2:
-SRB2, SRB2Kart, SuperTux2, Celeste (Pico-8 Port), Flappy Bird, SM64 Port, RetroPie (automatically installs with Retropie), Box64 <br>
+### The following programs (and many others!) require modern SDL2:
+SRB2, SRB2Kart, SuperTux2, Celeste (Pico-8 Port), Flappy Bird, SM64 Port, RetroPie, Box64 <br>
 
 ## And that's all! You're all set to install just about any other program included in the Megascript. Check the individual wiki pages to read more on a particular game or program.
-(If possible, you **definitely** want to hook up a USB keyboard and/or mouse to make setup easier...)
+If possible, you **definitely** want to hook up a USB keyboard and/or mouse to make setup easier...
