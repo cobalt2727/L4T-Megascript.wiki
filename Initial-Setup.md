@@ -10,7 +10,7 @@ If you are using a Nintendo Switch on L4T Ubuntu 3.4.0 or newer, you already hav
 2\. Dump joycon pairing info in hekate (if you haven't ever done so).  
 3\. Boot your Switch and you will have the L4T Megascript in your applications list, which you can select to run the Megascript. <br>
 
-### Option B (works for [Jetson Nano](https://developer.nvidia.com/buy-jetson?product=jetson_nano) users, [Switchroot Focal](https://download.azka.li/nightly/focal/) beta testers, and most likely other Tegra hardware in Ubuntu - run the Megascript directly from the terminal just once and get an app icon for future launches):
+### Option B (works for [Nvidia Jetson](https://developer.nvidia.com/buy-jetson) users, and [Switchroot Focal](https://download.azka.li/nightly/focal/) beta testers - run the Megascript directly from the terminal just once and get an app icon for future launches):
 Boot L4T on your device and open a terminal (Ctrl + Alt + T or open `Terminal` from the app list), then copy and paste the following command to automatically update dependencies and run the Megascript: (Hint: We've got a headless mode! If running over SSH with no display, remove "gui")
 >
     bash <( wget -O - https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor2.sh ) "gui"
@@ -33,7 +33,7 @@ Currently the scripts include:<br>
 
 ### Flatpak Setup+Fix and GPU Hardware Acceleration for Tegra
 Workaround permissions issues due to options not supported in L4T Kernel <br>
-Install custom Tegra BSP Flatpak for GPU hardware acceleration ([you can find the sources for that here](https://github.com/cobalt2727/L4T-Megascript/tree/master/assets/Flatpak)) <br>
+Install custom Tegra BSP Flatpak for GPU hardware acceleration ([you can find the sources for that here](https://github.com/cobalt2727/L4T-Megascript/tree/master/assets/Flatpak)). BSP 32.3.1, 32.7.3, and 35.1.0 supported on T210, T186, T194, and T234.<br>
 Snaps have no hardware acceleration and we don't recommend that you use Snaps [at all](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh#L30)) <br>
 
 ### SDL2
