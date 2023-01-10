@@ -33,8 +33,9 @@ Currently the scripts include:<br>
 
 ### Flatpak Setup+Fix and GPU Hardware Acceleration for Tegra
 Workaround permissions issues due to options not supported in L4T Kernel <br>
-Install custom Tegra BSP Flatpak for GPU hardware acceleration ([you can find the sources for that here](https://github.com/cobalt2727/L4T-Megascript/tree/master/assets/Flatpak)). BSP 32.3.1, 32.7.3, and 35.1.0 supported on T210, T186, T194, and T234.<br>
-Snaps have no hardware acceleration and we don't recommend that you use Snaps [at all](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh#L30)) <br>
+Install custom Tegra BSP Flatpak for GPU hardware acceleration ([you can find the sources for that here](https://github.com/cobalt2727/L4T-Megascript/tree/master/assets/Flatpak)).<br>
+BSP 32.3.1, 32.7.3, and 35.1.0 supported on T210, T186, T194, and T234. If you are a developer and the version of the BSP you need is not supported, follow the sources above to package your own alternative BSP or ask in our Discord server for help.<br>
+Snaps have no hardware acceleration and we don't recommend that you use Snaps [at all](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/init.sh#L30)<br>
 
 ### SDL2
 Installs SDL2.26.1 Debian binaries compiled on Ubuntu Bionic (http://deb.debian.org/debian/pool/main/libs/libsdl2/libsdl2_2.26.1+dfsg-1.dsc).<Br>
