@@ -6,7 +6,7 @@ https://wiki.switchroot.org/en/Linux/Ubuntu-Install-Guide
 ## Install/Run the Megascript
 If you are using a Nintendo Switch on L4T Ubuntu 3.4.0 or newer, you already have the L4T Megascript. Search your applications list for the <img src="https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/assets/L4T_Megascript-logo-transparent.png" width="30"> icon.
 ### Option A (no terminal use needed, update to L4T 3.4.0+ for use on Nintendo Switch only - not applicable to other Tegra hardware):
-1\. If you're already using 5.0.0, go directly to step 2. However, if you're on an older version (3.3.0 or lower), run the following in terminal `sudo apt update && sudo apt-get dist-upgrade`, update hekate to 6.0.1 or newer, and reboot. <br>
+1\. If you're already using 5.0.0, go directly to step 2. However, if you're on an older version (3.3.0 or lower), open the "Software Updater" app and click "Install now" or run the following in terminal `sudo apt update && sudo apt-get dist-upgrade`, update hekate to 6.0.1 or newer, and reboot. <br>
 2\. Dump joycon pairing info in hekate (if you haven't ever done so).  
 3\. Boot your Switch and you will have the L4T Megascript in your applications list, which you can select to run the Megascript. <br>
 
