@@ -1,6 +1,5 @@
 ##  Start here
 ### [Initial Setup](https://github.com/cobalt2727/L4T-Megascript/wiki/Initial-Setup)
-##### [JoyCon Mouse](https://github.com/cobalt2727/L4T-Megascript/wiki/Initial-Setup#joy-con-mouse)
 ### [All Scripts](https://github.com/cobalt2727/L4T-Megascript/wiki)
 
 ## Emulation
