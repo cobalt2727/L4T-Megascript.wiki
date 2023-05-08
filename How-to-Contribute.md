@@ -1,15 +1,15 @@
 # How do I write a script?
-Usually the scripts as part of the megascript start off with other developer documentation at the repository of the game/application/program that you are trying to automate setting up.
+Usually the scripts included in the Megascript start off with developer documentation at the repository of the game/application/program that you are trying to automate setup for.
 
-Every script in this repo can be used as reference material for [how to write to a file as root](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/box64.sh#L53), [how to prompt the user for input](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/init.sh#L20), and many more examples throughout the scripts.
+Every script in this repo can be used as reference material for [how to write to a file as root](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/box64.sh#L53), [how to prompt the user for input](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/init.sh#L20), and many more such techniques.
 
 ## The available functions
-All available functions can be found in the [functions.sh file](https://github.com/cobalt2727/L4T-Megascript/blob/master/functions.sh)<br>
-A few of the most important functions are detailed below
+All available functions can be found in the [functions.sh file](https://github.com/cobalt2727/L4T-Megascript/blob/master/functions.sh).<br>
+A few of the most _important_ functions are detailed below...
 
 ### `error`
 This function is used to stop a script and write a line of red text to the terminal if a particular command reports an error code (like if a `make install` fails).<br>
-If a script errors, the log files for running that script can be optionally sent to our [Discord](https://discord.gg/abgW2AG87Z) in a channel with message history turned off for everyone except staff.<br>
+If a script errors, the log files for running that script can be optionally sent to our [Discord](https://discord.gg/abgW2AG87Z) in a special channel where message _history_ is turned off for everyone except staff for privacy reasons.<br>
 Usage is as follows:
 ```bash
 sudo apt install exampleprogramname || error "something is wrong with the user's repositories, or their internet dropped out while installing a dependency"
@@ -29,13 +29,13 @@ git clone https://github.com/torvalds/linux || error_user "Your internet isn't w
 This function saves the `jetson_model` and `architecture` variables for use within the scripts. <br>
 Currently it's automatically called for ALL scripts, so you don't need to manually run it, but take note of the variables below that are available to you: <br>
 
-`jetson_model` contains one of: tegra-2, tegra-3, tegra-4, tegra-x1, tegra-x2, xavier or an empty string <br>
-refer to the [box64.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh) script for a good use of the jetson_model type to change cmake options when configuring box64 <br>
+`jetson_model` contains one of: `tegra-2`, `tegra-3`, `tegra-4`, `tegra-x1`, `tegra-x2`, `xavier`, or an empty string.<br>
+Refer to the [box64.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh) script for a good use of the `jetson_model` type to change cmake options when configuring box64.<br>
 
-`dpkg_architecture` (Debian-Ubuntu exclusive) contains the main userspace CPU type: arm64, armhf, i386, amd64, etc<br>
+`dpkg_architecture` (Debian/Ubuntu exclusive) contains the main userspace CPU type: arm64, armhf, i386, amd64, etc<br>
 `architecture` (works across all Linux distros, Fedora included) contains the actual native CPU architecture: aarch64, armv7l, armv6l, x86_64, i386, etc<br>
 
-refer to the [discord.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh) script for a good example of the `dpkg_architecture` and `architecture` variables in action - note that `dpkg_architecture` was used on the Debian/Ubuntu side to achieve parity with how Webcord's releases are named by architecture.
+Refer to the [discord.sh](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh) script for a good example of the `dpkg_architecture` and `architecture` variables in action - note that `dpkg_architecture` was used on the Debian/Ubuntu side to achieve parity with how [Webcord's releases are named by architecture](https://github.com/SpacingBat3/WebCord/releases).
 
 ### `package_available`
 The L4T Megascript primarily targets Ubuntu 18.04, since that's what Nvidia and the Switchroot team both officially support, but if you'll look over the code you'll see we believe it's important to support future Ubuntu revisions going forward. In 18.04, `qt5-default` is a package that sets Qt5 to be the default Qt version, as well as providing a default configuration for `qtchooser`. It's needed for a few of our scripts; however, it doesn't exist in Ubuntu versions higher than 20.04.
