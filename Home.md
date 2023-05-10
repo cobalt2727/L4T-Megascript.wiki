@@ -74,8 +74,6 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 ## Development
 **[Thonny Python IDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/thonny.sh)**: Thonny is an integrated development environment for Python that is designed for beginners 
 
-**[VSCode](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/vscode.sh)**: Code editor redefined and optimized for building/debugging modern web + cloud applications 
-
 **[Sublime Text](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/sublime-text.sh)**: Sublime Text is a sophisticated text editor for code, markup and prose 
 
 **[Github CLI](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/github-cli.sh)**: GitHub's official command line tool 
