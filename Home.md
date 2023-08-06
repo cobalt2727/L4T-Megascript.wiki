@@ -43,7 +43,7 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Minecraft Bedrock](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft-bedrock-appimage.sh)**: Android Minecraft Bedrock version. Ownership of the Google Play version required (1.16.X and up for ARM64 only systems) 
 
-**[Metaforce](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/metaforce.sh)**: (WARNING - this script is experimental) An attempt to recreate the engine for Retro Studios' GameCube/Wii games, currently only supports Metroid Prime 1 with KB/M controls or a Wii U GC Adapter 
+**[Metaforce](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/metaforce.sh)**: An attempt to recreate the engine for Retro Studios' GameCube/Wii games, currently only supports Metroid Prime 1 
 
 **[OpenMW](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/openmw.sh)**: An open source re-implementation and extension of the Gamebryo engine for Morrowind. 
 
