@@ -39,8 +39,6 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 ## Games And Emulators
 **[Dolphin](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/dolphin/main.sh)**: Gamecube and Wii emulator, latest development version 
 
-**[MultiMC (Minecraft Java)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh)**: Minecraft Launcher, Instance, and Mod Manager 
-
 **[Minecraft Bedrock](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft-bedrock-appimage.sh)**: Android Minecraft Bedrock version. Ownership of the Google Play version required (1.16.X and up for ARM64 only systems) 
 
 **[Metaforce](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/metaforce.sh)**: An attempt to recreate the engine for Retro Studios' GameCube/Wii games, currently only supports Metroid Prime 1 
