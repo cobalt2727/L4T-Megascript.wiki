@@ -10,7 +10,7 @@ If you are using a Nintendo Switch on L4T Ubuntu 3.4.0 or newer, you already hav
 2\. Dump joycon pairing info in hekate (if you haven't ever done so).  
 3\. Boot your Switch and you will have the L4T Megascript in your applications list, which you can select to run the Megascript. <br>
 
-### Option B (works for [Nvidia Jetson](https://developer.nvidia.com/buy-jetson) users on **18.04/20.04** and Fedora users - run the Megascript directly from the terminal just once and get an app icon for future launches):
+### Option B (works for [Nvidia Jetson](https://developer.nvidia.com/buy-jetson) users on **18.04+** and Fedora users - run the Megascript directly from the terminal just once and get an app icon for future launches):
 Boot L4T on your device and open a terminal (Ctrl + Alt + T or open `Terminal` from the app list), then copy and paste the following command to automatically update dependencies and run the Megascript: (Hint: We've got a fully functional headless mode! If running over SSH with no display, remove "gui" - just bear in mind that you can't batch install programs in this interface.)
 >
     bash <( wget -O - https://raw.githubusercontent.com/cobalt2727/L4T-Megascript/master/core_refactor2.sh ) "gui"
