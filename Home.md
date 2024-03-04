@@ -43,8 +43,6 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[SM64Port](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SM64.sh)**: A native port of the classic game for the N64 (requires a ROM) 
 
-**[Citra](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/citra.sh)**: 3DS emulator 
-
 **[MelonDS](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/melonDS.sh)**: DS emulator which aims to provide fast and accurate Nintendo DS emulation 
 
 **[SRB2](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2.sh)**: A 3D open-source Sonic the Hedgehog fangame built using a modified version of Doom 
