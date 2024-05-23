@@ -14,7 +14,6 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 [Games And Emulators](https://github.com/cobalt2727/L4T-Megascript/wiki#games-and-emulators)
 [Development](https://github.com/cobalt2727/L4T-Megascript/wiki#development)
 [Extras](https://github.com/cobalt2727/L4T-Megascript/wiki#extras)
-[Desktop Environments](https://github.com/cobalt2727/L4T-Megascript/wiki#desktop-environments)
 ## Scripts
 **[Auto Updater](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/update.sh)**: Update/fix system packages and programs installed via the Megascript (run this frequently!) 
 
@@ -80,19 +79,4 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 **[Barrier](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/barrier.sh)**: Share your mouse and keyboard between multiple computers 
 
 **[ALL THE SHOVELWARE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/almost_nineteen_entire_gigabytes_of_shovelware.sh)**: (WARNING: THIS IS LIKE 19 GB) Literally just installs all packages starting with games 
-
-## Desktop Environments
-**[Budgie Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/budgie.sh)**: Budgie's design emphasizes simplicity, minimalism and elegance 
-
-**[Cinnamon Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/cinnamon.sh)**: (WARNING - this script is experimental) Cinnamon is a free and open-source desktop environment for the X Window System that derives from GNOME 3 but follows traditional desktop metaphor conventions 
-
-**[LXDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/lxde.sh)**: (WARNING - this script is experimental) LXDE is a free desktop environment with comparatively low resource requirements 
-
-**[Mate Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/mate.sh)**: (WARNING - this script is experimental) An Argentine user of Arch Linux started the MATE project to fork and continue GNOME 2 in response to the negative reception of GNOME 3, which had replaced its traditional taskbar with GNOME Shell 
-
-**[Openbox](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/openbox.sh)**: (WARNING - this script is experimental) Openbox is a free, stacking window manager for the X Window System 
-
-**[UKUI Desktop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/ukui.sh)**: UKUI provides a simpler and more enjoyable experience for browsing, searching and managing your computer 
-
-**[XFCE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/desktop_environments/xfce.sh)**: XFCE aims to be fast and lightweight while still being visually appealing and easy to use 
 
