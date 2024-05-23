@@ -78,5 +78,3 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Barrier](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/barrier.sh)**: Share your mouse and keyboard between multiple computers 
 
-**[ALL THE SHOVELWARE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/almost_nineteen_entire_gigabytes_of_shovelware.sh)**: (WARNING: THIS IS LIKE 19 GB) Literally just installs all packages starting with games 
-
