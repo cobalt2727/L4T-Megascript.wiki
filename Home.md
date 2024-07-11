@@ -21,6 +21,8 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[moonlight-qt](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/moonlight.sh)**: Stream games from your PC (NVIDIA GPUs use GeForce Experience on Windows (or Sunshine on Linux) AMD GPUs use Sunshine on Windows/Linux)! 
 
+**[Discord (Webcord)](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/discord.sh)**: Discord Web App made in Electron 
+
 **[Install custom themes](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/custom-theme-toolbox.sh)**: Script to build ocs-url to enable Install buttons on the Pling store and auto sync QT/GTK themes 
 
 **[Box64](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh)**: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems 
