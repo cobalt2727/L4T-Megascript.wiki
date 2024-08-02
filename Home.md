@@ -80,3 +80,5 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Barrier](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/barrier.sh)**: Share your mouse and keyboard between multiple computers 
 
+**[KeePassXC](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/extras/KeePassXC.sh)**: A modern, secure, and open-source password manager that stores and manages your most sensitive information. 
+
