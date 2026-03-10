@@ -1,7 +1,7 @@
 # How do I write a script?
 Usually the scripts included in the Megascript start off with developer documentation at the repository of the game/application/program that you are trying to automate setup for.
 
-Every script in this repo can be used as reference material for [how to write to a file as root](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/box64.sh#L53), [how to prompt the user for input](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/init.sh#L20), and many more such techniques.
+Most scripts in this repo can be used as reference material for things like [how to write to a file as root](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/box64.sh#L53), [how to prompt the user for input](https://github.com/cobalt2727/L4T-Megascript/blob/995fd32eccf8e4de4bc776ffbe64f1b5770d8ab9/scripts/init.sh#L20), and many more such techniques.
 
 ## The available functions
 All available functions can be found in the [functions.sh file](https://github.com/cobalt2727/L4T-Megascript/blob/master/functions.sh).<br>
@@ -95,3 +95,24 @@ elif [[ $output == "maybe" ]]; then
   echo "What do you mean maybe? "
 fi
 ```
+
+## Note for adding apps to the UI
+
+Just adding a .sh file to the scripts folder in a pull request isn't enough for your app to appear in the UI, it must be given a name and some attributes to describe it in the [app lists file](https://github.com/cobalt2727/L4T-Megascript/blob/master/megascript_apps.txt). If the below seems like too much of a hassle, you can ignore it! We accept pull requests without an app entry if you'd rather not figure out how to categorize all this yourself.
+
+Have a look at this example line, for the pi-apps tool.
+
+```bash
+fn="Pi-Apps";;d="The most popular app store for ARM computers.";;sn="pi-apps.sh";;f="scripts";;blacklist="fedora"
+```
+
+- `fn=` The app's name as it appears in the app list.
+- `d=` The description.
+- `sn=` The name of the script's .sh file.
+- `f=` The folder the script appears in. The top-level `scripts` folder is acceptable if you can't think of a category, but putting it in an already-existing folder with scripts similar to it (like `games_and_emulators`) is highly encouraged. For example, `f="scripts/extras"` is not valid syntax, please use just `f="extras"` to put something in the [extras](https://github.com/cobalt2727/L4T-Megascript/tree/master/scripts/extras) folder.
+- `blacklist=` The [blacklist](https://github.com/cobalt2727/L4T-Megascript/blob/master/core_refactor2.sh#L289-L303) logic. Some apps don't work on older versions of operating systems, entire operating systems in general, or particular architectures. Pi-Apps here only exists for Debian and Ubuntu, so we hide it from anyone running the Megascript from Fedora.
+  - Adding something like `blacklist=bionic,focal,fedora,x86_64` would block a given app for:
+    - anyone on Ubuntu 18.04 "Bionic"
+    - anyone on Ubuntu 20.04 "Focal"
+    - anyone on Fedora
+    - anyone on a "regular" computer with the x86_64 architecture (note that architectures are filtered by the output of `uname -m` in a terminal).
