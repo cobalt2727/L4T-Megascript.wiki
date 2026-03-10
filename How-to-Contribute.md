@@ -111,7 +111,7 @@ fn="Pi-Apps";;d="The most popular app store for ARM computers.";;sn="pi-apps.sh"
 - `sn=` The name of the script's .sh file.
 - `f=` The folder the script appears in. The top-level `scripts` folder is acceptable if you can't think of a category, but putting it in an already-existing folder with scripts similar to it (like `games_and_emulators`) is highly encouraged. For example, `f="scripts/extras"` is not valid syntax, please use just `f="extras"` to put something in the [extras](https://github.com/cobalt2727/L4T-Megascript/tree/master/scripts/extras) folder.
 - `blacklist=` The [blacklist](https://github.com/cobalt2727/L4T-Megascript/blob/master/core_refactor2.sh#L289-L303) logic. Some apps don't work on older versions of operating systems, entire operating systems in general, or particular architectures. Pi-Apps here only exists for Debian and Ubuntu, so we hide it from anyone running the Megascript from Fedora.
-  - Adding something like `blacklist=bionic,focal,fedora,x86_64` would block a given app for:
+  - Adding something like `blacklist="bionic,focal,fedora,x86_64"` would block a given app for:
     - anyone on Ubuntu 18.04 "Bionic"
     - anyone on Ubuntu 20.04 "Focal"
     - anyone on Fedora
