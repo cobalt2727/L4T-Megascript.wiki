@@ -27,8 +27,6 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Box64](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/box64.sh)**: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems 
 
-**[Aegisub](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/aegisub.sh)**: Cross-platform advanced subtitle editor 
-
 **[LibreOffice Suite](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/libreoffice.sh)**: LibreOffice is a powerful and free office suite used by millions of people around the world to help you unleash your creativity and enhance your productivity. 
 
 **[htop](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/htop.sh)**: A useful command line utility for viewing cpu/thread usage and frequency 
@@ -44,13 +42,13 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[SM64Port](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SM64.sh)**: A native port of the classic game for the N64 (requires a ROM) 
 
-**[Citra](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/citra.sh)**: 3DS emulator 
+**[Azahar](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/azahar.sh)**: 3DS emulator (Citra successor) 
 
 **[MelonDS](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/melonDS.sh)**: DS emulator which aims to provide fast and accurate Nintendo DS emulation 
 
-**[SRB2](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2.sh)**: A 3D open-source Sonic the Hedgehog fangame built using a modified version of Doom 
+**[mGBA](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/mGBA.sh)**: A new generation of Game Boy Advance emulator 
 
-**[SRB2Kart](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2Kart.sh)**: A kart racing game using SRB2 as a base 
+**[SRB2](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SRB2.sh)**: A 3D open-source Sonic the Hedgehog fangame built using a modified version of Doom 
 
 **[RetroPie](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/retropie_auto.sh)**: Powerful frontend for both emulators and native programs alike 
 
@@ -65,6 +63,8 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 **[SuperTuxKart](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/supertuxkart.sh)**: SuperTuxKart is a free kart racing game that focuses on fun and not on realistic kart physics 
 
 **[Xemu](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/xemu.sh)**: Original Xbox emulator 
+
+**[RPGMaker](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/rpgmakermlinux-cicpoffs.sh)**: RPG Maker MV / MZ for Linux 
 
 ## Development
 **[Thonny Python IDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/thonny.sh)**: Thonny is an integrated development environment for Python that is designed for beginners 
