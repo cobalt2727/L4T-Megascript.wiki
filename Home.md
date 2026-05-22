@@ -56,6 +56,8 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Flappy Bird](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/flappy_install.sh)**: A game about a bird flying in between warp pipes 
 
+**[Steam](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/steam-switchdeck.sh)**: This uses Sildur's Switchdeck project to run the Steam UI natively and Box64 to emulate games. Performance varies. 
+
 **[SuperTux](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/ST2.sh)**: A 2D jump and run sidescroller game in a style similar to the original Super Mario games 
 
 **[SuperTuxKart](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/supertuxkart.sh)**: SuperTuxKart is a free kart racing game that focuses on fun and not on realistic kart physics 
