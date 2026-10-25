@@ -38,8 +38,6 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 
 **[Minecraft Bedrock](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft-bedrock-appimage.sh)**: Android Minecraft Bedrock version. Ownership of the Google Play version required (1.16.X and up for ARM64 only systems) 
 
-**[Metaforce](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/metaforce.sh)**: An attempt to recreate the engine for Retro Studios' GameCube/Wii games, currently only supports Metroid Prime 1 
-
 **[SM64Port](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/SM64.sh)**: A native port of the classic game for the N64 (requires a ROM) 
 
 **[Azahar](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/azahar.sh)**: 3DS emulator (Citra successor) 
@@ -65,6 +63,8 @@ You're in luck - we've got a Discord server: <a href="https://discord.gg/abgW2AG
 **[Xemu](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/xemu.sh)**: Original Xbox emulator 
 
 **[RPGMaker](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/rpgmakermlinux-cicpoffs.sh)**: RPG Maker MV / MZ for Linux 
+
+**[PortMaster](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/portmaster.sh)**: PortMaster is a simple GUI tool designed to facilitate the downloading and installation of game ports for linux handheld devices. 
 
 ## Development
 **[Thonny Python IDE](https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/development/thonny.sh)**: Thonny is an integrated development environment for Python that is designed for beginners 
